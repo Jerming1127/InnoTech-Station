@@ -1,0 +1,271 @@
+/* 校園跑酷　入口
+   Subject / audience: 到創科站選學生教程或教師簡報的老師和學生。
+   Aesthetic: 校園運動會／跑道——與學生教程同一套視覺語言，不是 SaaS。
+   Color: sky #7EBFE8/#C5E4F6, grass #2F8A3A/#54B04A/#1B5C28,
+          track #C17A3A/#8B4E22/#F6E7C6, navy #1E4A7A, uniform #4A86C1,
+          badge #E87B22, badge-deep #BE5A10, plaque #FFF6D8, paper #FFF9EE,
+          ink #163028, muted #3E5A4C.
+   Type: Fredoka = 標題；Noto Sans TC = 正文（Google Fonts，後備 PingFang TC / Microsoft JhengHei）。
+   Layout: 頂欄＋短開場，兩扇同等入口並排（窄屏上下疊），底部返回創科站。
+   Principles: 跑道邊線是唯一裝飾母題；整張門可點；不用通用卡片陰影堆疊。
+*/
+
+:root {
+  --sky-top: #7EBFE8;
+  --sky: #C5E4F6;
+  --grass: #2F8A3A;
+  --grass-light: #54B04A;
+  --grass-dark: #1B5C28;
+  --track: #C17A3A;
+  --track-dark: #8B4E22;
+  --lane: #F6E7C6;
+  --navy: #1E4A7A;
+  --uniform: #4A86C1;
+  --badge: #E87B22;
+  --badge-deep: #BE5A10;
+  --plaque: #FFF6D8;
+  --paper: #FFF9EE;
+  --ink: #163028;
+  --muted: #3E5A4C;
+  --white: #fffef8;
+  --header-h: 3.4rem;
+  --font-display: "Fredoka", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-body: "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, var(--sky-top) 0, var(--sky) 7rem, var(--paper) 16rem)
+    var(--paper);
+  min-height: 100vh;
+}
+
+a { color: var(--navy); }
+a:hover { color: var(--badge-deep); }
+:focus-visible {
+  outline: 3px solid var(--badge);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -4rem;
+  z-index: 40;
+  background: var(--navy);
+  color: var(--white);
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  text-decoration: none;
+}
+.skip:focus { top: 0.5rem; }
+
+/* —— 頂欄：底部三色跑道邊 —— */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--paper);
+  min-height: var(--header-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 1.25rem 0.55rem;
+  box-shadow: 0 6px 0 var(--track), 0 9px 0 var(--lane), 0 12px 0 var(--track-dark);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--navy);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.brand:hover { color: var(--badge-deep); }
+
+/* —— 語言切換：中文 / English —— */
+.top .lang {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.12rem;
+  border: 2px solid var(--navy);
+  border-radius: 999px;
+  background: var(--white);
+  margin-left: auto;
+}
+.top .lang a,
+.top .lang .lang-current {
+  display: inline-block;
+  padding: 0.12rem 0.65rem;
+  border-radius: 999px;
+  font-family: var(--font-display), var(--font-body), sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.top .lang a { color: var(--navy); }
+.top .lang a:hover { background: var(--sky); }
+.top .lang .lang-current { background: var(--navy); color: var(--white); }
+
+.wrap {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 2.4rem 1.4rem 4.5rem;
+}
+
+.hero { margin: 0 0 1.8rem; padding: 0.4rem 0 0; }
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  line-height: 1.05;
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+  letter-spacing: 0.01em;
+}
+.hero .lead {
+  margin: 0 0 0.7rem;
+  font-size: 1.12rem;
+  color: var(--ink);
+  max-width: 28em;
+}
+.hero .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hero .meta li {
+  background: var(--navy);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+}
+
+/* —— 兩扇門：跑道邊線銘牌，不是陰影卡片 —— */
+.doors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin: 0 0 2.25rem;
+  align-items: stretch;
+}
+
+.door {
+  --door: var(--navy);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 14rem;
+  margin: 0;
+  padding: 1.35rem 1.35rem 1.2rem;
+  background: var(--plaque);
+  border: 3px solid var(--track-dark);
+  border-top-width: 14px;
+  border-top-color: var(--door);
+  border-radius: 0.35rem;
+  box-shadow: 6px 6px 0 var(--lane);
+}
+.door--student { --door: var(--navy); }
+.door--teacher { --door: var(--badge); }
+
+.door h2 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3.4vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+.door-primary {
+  color: var(--navy);
+  text-decoration: none;
+}
+.door-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.door-lead {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  max-width: 22em;
+}
+.door-alt {
+  position: relative;
+  z-index: 1;
+  margin: auto 0 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+.door-alt a {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.45rem 0;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.door:hover {
+  background: var(--white);
+  box-shadow: 8px 8px 0 var(--lane);
+}
+.door:hover .door-primary { color: var(--badge-deep); }
+
+.door:has(.door-primary:focus-visible) {
+  outline: 3px solid var(--badge);
+  outline-offset: 3px;
+}
+.door:has(.door-primary:focus-visible) .door-primary {
+  outline: none;
+}
+
+.back {
+  margin: 0;
+  font-weight: 700;
+}
+.back a { text-underline-offset: 0.18em; }
+
+@media (max-width: 720px) {
+  .doors {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .door { min-height: 11rem; }
+}
+
+@media (max-width: 420px) {
+  .brand { font-size: 1.15rem; }
+  .top .lang a,
+  .top .lang .lang-current { padding: 0.1rem 0.5rem; font-size: 0.8rem; }
+  .wrap { padding: 1.6rem 1rem 3.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .door { box-shadow: 6px 6px 0 var(--lane); }
+  .door:hover { box-shadow: 6px 6px 0 var(--lane); }
+}
