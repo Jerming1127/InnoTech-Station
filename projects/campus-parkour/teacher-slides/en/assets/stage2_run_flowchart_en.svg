@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2880" viewBox="0 0 3840 2880">
+<defs>
+<filter id="ds" x="-12%" y="-12%" width="130%" height="140%">
+<feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1A2B3C" flood-opacity="0.18"/>
+</filter>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+<path d="M0,1 L11,6 L0,11 Z" fill="#1A2B3C"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#F4EFE4"/>
+<style>text{font-family:"Noto Sans CJK TC","Noto Sans CJK HK","Noto Sans CJK SC",sans-serif;}</style>
+<rect x="0.0" y="0.0" width="3840.0" height="220.0" rx="0.0" ry="0.0" fill="#134853" stroke="none" stroke-width="0"/>
+<text x="80.0" y="88.0" text-anchor="start" dominant-baseline="central" font-size="86" font-weight="700" fill="#FFFFFF">Stage 2   Run with costumes</text>
+<text x="80.0" y="168.0" text-anchor="start" dominant-baseline="central" font-size="40" font-weight="400" fill="#D6EEEA">Sprite “玩家”   On the ground, switch costume between Run and Run2</text>
+<polygon points="3420.0,48.0 3520.0,83.0 3420.0,118.0 3320.0,83.0" fill="#FFE59A" stroke="#A56B00" stroke-width="4" stroke-linejoin="round"/>
+<text x="3420.0" y="83.0" text-anchor="middle" dominant-baseline="central" font-size="28" font-weight="700" fill="#1A2B3C">Decision</text>
+<text x="3544.0" y="83.0" text-anchor="start" dominant-baseline="central" font-size="30" font-weight="700" fill="#FFFFFF">Yes / No</text>
+<rect x="2680.0" y="55.0" width="200.0" height="58.0" rx="14.0" ry="14.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="3"/>
+<text x="2780.0" y="84.0" text-anchor="middle" dominant-baseline="central" font-size="28" font-weight="700" fill="#1A2B3C">Step</text>
+<text x="2900.0" y="84.0" text-anchor="start" dominant-baseline="central" font-size="30" font-weight="700" fill="#FFFFFF">Follow the arrows</text>
+<text x="80.0" y="2832.0" text-anchor="start" dominant-baseline="central" font-size="30" font-weight="400" fill="#3E5366">Campus Parkour   Student flowchart    Sprite: 玩家</text>
+<rect x="1470.0" y="275.0" width="900.0" height="130.0" rx="65.0" ry="65.0" fill="#1C7A4A" stroke="#0E4F2F" stroke-width="4" filter="url(#ds)"/>
+<line x1="1540.0" y1="320.4" x2="1540.0" y2="359.6" stroke="#F2F6F2" stroke-width="5.8" stroke-linecap="round"/>
+<polygon points="1543.5,322.8 1572.2,336.6 1543.5,350.3" fill="#7ED957"/>
+<text x="1948.0" y="340.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#FFFFFF">when green flag clicked</text>
+<rect x="1470.0" y="465.0" width="900.0" height="130.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="1473.0" y="473.0" width="16.0" height="114.0" rx="8.0" ry="8.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<rect x="1498.0" y="479.0" width="118.0" height="40.0" rx="10.0" ry="10.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<text x="1557.0" y="499.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#1A2B3C">Control</text>
+<text x="1926.0" y="540.0" text-anchor="middle" dominant-baseline="central" font-size="42" font-weight="700" fill="#1A2B3C">wait 0.05 seconds</text>
+<rect x="1470.0" y="660.0" width="900.0" height="140.0" rx="26.0" ry="26.0" fill="#FFF4DE" stroke="#C47A00" stroke-width="5" filter="url(#ds)"/>
+<rect x="1486.0" y="674.0" width="118.0" height="40.0" rx="10.0" ry="10.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<text x="1545.0" y="694.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#1A2B3C">Control</text>
+<path d="M 1551.0,718.9 A 22.0,22.0 0 1 1 1556.9,752.1" fill="none" stroke="#C47A00" stroke-width="5" stroke-linecap="round"/>
+<polygon points="1556.9,752.1 1560.6,740.7 1561.9,746.2 1567.4,746.5" fill="#C47A00"/>
+<text x="1940.0" y="738.0" text-anchor="middle" dominant-baseline="central" font-size="42" font-weight="700" fill="#1A2B3C">forever</text>
+<polygon points="1920.0,870.0 2410.0,1080.0 1920.0,1290.0 1430.0,1080.0" fill="#FFE59A" stroke="#A56B00" stroke-width="6" stroke-linejoin="round" filter="url(#ds)"/>
+<text x="1920.0" y="1028.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">進行中 = 1</text>
+<text x="1920.0" y="1080.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">and y position = -22?</text>
+<text x="1920.0" y="1132.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">(on the ground)</text>
+<polyline points="1920.0,405.0 1920.0,447.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1920.0,465.0 1911.1,442.7 1920.0,449.4 1928.9,442.7" fill="#1A2B3C"/>
+<polyline points="1920.0,595.0 1920.0,642.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1920.0,660.0 1911.1,637.7 1920.0,644.4 1928.9,637.7" fill="#1A2B3C"/>
+<polyline points="1920.0,800.0 1920.0,852.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1920.0,870.0 1911.1,847.7 1920.0,854.4 1928.9,847.7" fill="#1A2B3C"/>
+<rect x="410.0" y="1405.0" width="820.0" height="150.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="413.0" y="1413.0" width="16.0" height="134.0" rx="8.0" ry="8.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<rect x="438.0" y="1419.0" width="98.0" height="40.0" rx="10.0" ry="10.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<text x="487.0" y="1439.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#FFFFFF">Looks</text>
+<text x="826.0" y="1490.0" text-anchor="middle" dominant-baseline="central" font-size="42" font-weight="700" fill="#1A2B3C">switch costume to  Run</text>
+<rect x="410.0" y="1625.0" width="820.0" height="130.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="413.0" y="1633.0" width="16.0" height="114.0" rx="8.0" ry="8.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<rect x="438.0" y="1639.0" width="118.0" height="40.0" rx="10.0" ry="10.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<text x="497.0" y="1659.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#1A2B3C">Control</text>
+<text x="826.0" y="1700.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">wait 0.12 seconds</text>
+<rect x="410.0" y="1825.0" width="820.0" height="150.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="413.0" y="1833.0" width="16.0" height="134.0" rx="8.0" ry="8.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<rect x="438.0" y="1839.0" width="98.0" height="40.0" rx="10.0" ry="10.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<text x="487.0" y="1859.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#FFFFFF">Looks</text>
+<text x="826.0" y="1910.0" text-anchor="middle" dominant-baseline="central" font-size="42" font-weight="700" fill="#1A2B3C">switch costume to  Run2</text>
+<rect x="410.0" y="2045.0" width="820.0" height="130.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="413.0" y="2053.0" width="16.0" height="114.0" rx="8.0" ry="8.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<rect x="438.0" y="2059.0" width="118.0" height="40.0" rx="10.0" ry="10.0" fill="#FFAB19" stroke="none" stroke-width="0"/>
+<text x="497.0" y="2079.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#1A2B3C">Control</text>
+<text x="826.0" y="2120.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">wait 0.12 seconds</text>
+<rect x="2570.0" y="1610.0" width="900.0" height="280.0" rx="26.0" ry="26.0" fill="#FFFFFF" stroke="#1A2B3C" stroke-width="4" filter="url(#ds)"/>
+<rect x="2573.0" y="1618.0" width="16.0" height="264.0" rx="8.0" ry="8.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<rect x="2598.0" y="1624.0" width="98.0" height="40.0" rx="10.0" ry="10.0" fill="#9966FF" stroke="none" stroke-width="0"/>
+<text x="2647.0" y="1644.0" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#FFFFFF">Looks</text>
+<text x="3026.0" y="1733.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">Don&#x27;t switch these two costumes</text>
+<text x="3026.0" y="1787.0" text-anchor="middle" dominant-baseline="central" font-size="40" font-weight="700" fill="#1A2B3C">Keep the jump costume while jumping</text>
+<polyline points="1430.0,1080.0 820.0,1080.0 820.0,1387.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="820.0,1405.0 811.1,1382.7 820.0,1389.4 828.9,1382.7" fill="#1A2B3C"/>
+<rect x="783.0" y="1057.0" width="74.0" height="46.0" rx="23.0" ry="23.0" fill="#1C7A4A" stroke="none" stroke-width="0"/>
+<text x="820.0" y="1080.0" text-anchor="middle" dominant-baseline="central" font-size="28" font-weight="700" fill="#FFFFFF">Yes</text>
+<polyline points="820.0,1555.0 820.0,1607.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="820.0,1625.0 811.1,1602.7 820.0,1609.4 828.9,1602.7" fill="#1A2B3C"/>
+<polyline points="820.0,1755.0 820.0,1807.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="820.0,1825.0 811.1,1802.7 820.0,1809.4 828.9,1802.7" fill="#1A2B3C"/>
+<polyline points="820.0,1975.0 820.0,2027.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="820.0,2045.0 811.1,2022.7 820.0,2029.4 828.9,2022.7" fill="#1A2B3C"/>
+<polyline points="2410.0,1080.0 3020.0,1080.0 3020.0,1592.7" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="3020.0,1610.0 3011.1,1587.7 3020.0,1594.4 3028.9,1587.7" fill="#1A2B3C"/>
+<rect x="2986.5" y="1057.0" width="67.0" height="46.0" rx="23.0" ry="23.0" fill="#B3542C" stroke="none" stroke-width="0"/>
+<text x="3020.0" y="1080.0" text-anchor="middle" dominant-baseline="central" font-size="28" font-weight="700" fill="#FFFFFF">No</text>
+<circle cx="1920.0" cy="2340.0" r="12.0" fill="#1A2B3C" stroke="none" stroke-width="0"/>
+<polyline points="820.0,2175.0 820.0,2340.0 1919.3,2340.0" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1920.0,2340.0 1919.1,2340.4 1919.3,2340.0 1919.1,2339.6" fill="#1A2B3C"/>
+<polyline points="820.0,2340.0 1920.0,2340.0" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="3020.0,1890.0 3020.0,2340.0 1937.3,2340.0" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1920.0,2340.0 1942.3,2331.1 1935.6,2340.0 1942.3,2348.9" fill="#1A2B3C"/>
+<polyline points="1920.0,2360.0 1920.0,2400.0 180.0,2400.0 180.0,730.0 1452.7,730.0" fill="none" stroke="#1A2B3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1470.0,730.0 1447.7,738.9 1454.4,730.0 1447.7,721.1" fill="#1A2B3C"/>
+<rect x="121.0" y="1541.0" width="118.0" height="48.0" rx="16.0" ry="16.0" fill="#FFFDF8" stroke="#1A2B3C" stroke-width="3"/>
+<text x="180.0" y="1565.0" text-anchor="middle" dominant-baseline="central" font-size="28" font-weight="700" fill="#1A2B3C">Again</text>
+<rect x="330.0" y="2455.0" width="980.0" height="130.0" rx="18.0" ry="18.0" fill="#FFF6D4" stroke="#C47A00" stroke-width="3"/>
+<text x="820.0" y="2500.0" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="400" fill="#1A2B3C">Run and Run2 are costume names</text>
+<text x="820.0" y="2540.0" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="400" fill="#1A2B3C">Run2 is not a training class name</text>
+</svg>
