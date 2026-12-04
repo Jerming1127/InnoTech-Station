@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Parkour  Teacher Slides</title>
+<link rel="preload" href="assets/fonts/NotoSansCJKtc-Black-full.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/NotoSansCJKtc-Bold-full.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="slides.css">
+<link rel="alternate" hreflang="zh-Hant-HK" href="../">
+<link rel="alternate" hreflang="en" href="./">
+</head>
+<body>
+<div class="viewport" id="viewport">
+  <div class="deck" id="deck">
+
+    <!-- 1 Title -->
+    <section class="slide title-slide" data-title="Title" aria-label="Title">
+      <div class="sky" aria-hidden="true">
+        <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+      </div>
+      <div class="title-copy">
+        <p class="title-kicker">Teacher slides</p>
+        <h1 class="title-main">Campus Parkour</h1>
+        <p class="title-sub">AI Game Making Course</p>
+        <p class="title-desc">Three student flowcharts + real block screenshots</p>
+        <ul class="title-stages">
+          <li class="ts1"><span>1</span>Jump with a pose</li>
+          <li class="ts2"><span>2</span>Run with costumes</li>
+          <li class="ts3"><span>3</span>Obstacles appear</li>
+        </ul>
+      </div>
+      <img class="title-girl" src="assets/character_jump.png" alt="">
+    </section>
+
+    <!-- 2 Overview -->
+    <section class="slide overview-slide" data-title="Three stages at a glance" aria-label="Three stages at a glance">
+      <header class="shead">
+        <h2>Three stages, three flowcharts</h2>
+      </header>
+      <div class="ov-grid">
+        <article class="ov-card ov1">
+          <div class="ov-head"><span class="ov-num">1</span><h3>Jump with a pose</h3></div>
+          <div class="ov-thumb"><img src="assets/stage1_jump_flowchart_en.png" alt="Stage 1 flowchart thumbnail"></div>
+          <ul class="ov-points">
+            <li>Paste <b>your own</b> model URL into the empty <b class="ext">use model</b></li>
+            <li><b class="ext">when model detects Jump</b> and the keyboard both <b class="nw-i">broadcast "跳躍"</b></li>
+          </ul>
+          <p class="ov-role">Sprite "玩家"</p>
+        </article>
+        <article class="ov-card ov2">
+          <div class="ov-head"><span class="ov-num">2</span><h3>Run with costumes</h3></div>
+          <div class="ov-thumb"><img src="assets/stage2_run_flowchart_en.png" alt="Stage 2 flowchart thumbnail"></div>
+          <ul class="ov-points">
+            <li>Add a separate <b>when green flag clicked</b> script</li>
+            <li>On the ground, <b>switch costume to Run</b> and <b>Run2</b> in turn</li>
+          </ul>
+          <p class="ov-role">Sprite "玩家"</p>
+        </article>
+        <article class="ov-card ov3">
+          <div class="ov-head"><span class="ov-num">3</span><h3>Obstacles appear</h3></div>
+          <div class="ov-thumb"><img src="assets/stage3_obstacle_flowchart_en.png" alt="Stage 3 flowchart thumbnail"></div>
+          <ul class="ov-points">
+            <li>The original <b>hides</b> and keeps<br><b>creating clones of itself</b></li>
+            <li>Clones move left: <b class="nw-i">change x by (0 minus speed)</b></li>
+          </ul>
+          <p class="ov-role">Sprite "障礙"<span class="ov-obs"><img src="assets/obstacle_bush.png" alt=""><img src="assets/obstacle_tree.png" alt=""><img src="assets/obstacle_rock.png" alt=""></span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3 Stage 1 flowchart -->
+    <section class="slide flow-slide s1" data-title="Stage 1 flowchart" aria-label="Stage 1 flowchart">
+      <figure class="flow"><img src="assets/stage1_jump_flowchart_en.png" alt="Stage 1 Jump with a pose student flowchart"></figure>
+    </section>
+
+    <!-- 4 Stage 1 blocks -->
+    <section class="slide blocks-slide s1" data-title="Stage 1 key blocks" aria-label="Stage 1 key blocks">
+      <header class="shead shead-stage">
+        <span class="stage-badge">Stage 1</span>
+        <h2>Key blocks<span class="shead-sub">Sprite "玩家"</span></h2>
+      </header>
+      <div class="b1-grid">
+        <figure class="panel p-empty">
+          <figcaption><span class="step-no">A</span><span>Student's <b class="ext">use model</b> URL is empty</span><span class="cap-break"></span><span class="tag tag-do">You do this</span></figcaption>
+          <div class="imgbox"><img src="assets/crop_11_use_model_empty.png" alt="when green flag clicked, use model (URL empty), video on, video transparency 80"></div>
+          <p class="pnote">Paste the <b>link copied after training your own model</b> into the empty field</p>
+        </figure>
+        <figure class="panel p-url">
+          <figcaption><span class="step-badge">Sample</span><span>A URL already pasted</span></figcaption>
+          <div class="imgbox"><img src="assets/crop_14_use_model_with_url.png" alt="use model with a sample URL filled in"></div>
+          <p class="pnote pnote-ex">Sample URL. <b>Not</b> for students to use.</p>
+        </figure>
+        <figure class="panel p-detect">
+          <figcaption><span class="step-no">B</span><span>Pose path</span><span class="tag tag-do">You do this</span></figcaption>
+          <div class="imgbox"><img src="assets/15_when_model_detects_jump_broadcast.png" alt="when model detects Jump, then broadcast 跳躍"></div>
+          <p class="pnote">Change Class 1 to <b>Jump</b></p>
+        </figure>
+        <figure class="panel p-keys">
+          <figcaption><span>Keyboard backup</span><span class="cap-break"></span><span class="tag tag-ready">Already built</span></figcaption>
+          <div class="imgbox keys-col">
+            <img src="assets/crop_16_space.png" alt="when space key pressed, broadcast 跳躍">
+            <img src="assets/crop_16_up.png" alt="when up arrow key pressed, broadcast 跳躍">
+          </div>
+        </figure>
+      </div>
+      <p class="merge-note">Both paths <b>broadcast "跳躍"</b> (jump). The jump itself is <b>already built</b>.</p>
+    </section>
+
+    <!-- 5 Stage 2 flowchart -->
+    <section class="slide flow-slide s2" data-title="Stage 2 flowchart" aria-label="Stage 2 flowchart">
+      <figure class="flow"><img src="assets/stage2_run_flowchart_en.png" alt="Stage 2 Run with costumes student flowchart"></figure>
+    </section>
+
+    <!-- 6 Stage 2 blocks -->
+    <section class="slide blocks-slide s2" data-title="Stage 2 key blocks" aria-label="Stage 2 key blocks">
+      <header class="shead shead-stage">
+        <span class="stage-badge">Stage 2</span>
+        <h2>Key blocks<span class="shead-sub">Sprite "玩家"</span></h2>
+      </header>
+      <div class="b2-grid">
+        <figure class="panel p-run">
+          <figcaption><span>Add a separate running-animation script</span></figcaption>
+          <div class="imgbox"><img src="assets/24_run_loop_full.png" alt="when green flag clicked, wait 0.05 seconds, forever, if 進行中 = 1 and y position = -22 then switch costume to Run, wait 0.12 seconds, switch costume to Run2, wait 0.12 seconds"></div>
+        </figure>
+        <ol class="callouts">
+          <li><span class="co-no">1</span><div><b>when green flag clicked</b> →<br><b>wait 0.05 seconds</b> → <b>forever</b></div></li>
+          <li><span class="co-no">2</span><div>Switch costumes only if<br><b class="nw-i">進行中 = 1</b> and <b class="nw-i">y position = -22</b><br><span class="nw-i">(on the ground)</span></div></li>
+          <li><span class="co-no">3</span><div><span class="nw-i"><b>switch costume to Run</b> → wait 0.12 seconds →</span><br><span class="nw-i"><b>switch costume to Run2</b> → wait 0.12 seconds</span></div></li>
+          <li class="co-else"><span class="co-no">No</span><div><span class="nw-i">Not on the ground (jumping):</span><br><b class="nw-i">don't switch</b>. <span class="nw-i">Keep the jump costume.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7 Stage 3 flowchart -->
+    <section class="slide flow-slide s3" data-title="Stage 3 flowchart" aria-label="Stage 3 flowchart">
+      <figure class="flow"><img src="assets/stage3_obstacle_flowchart_en.png" alt="Stage 3 Obstacles appear student flowchart: left, the original creates clones; right, what each clone does"></figure>
+    </section>
+
+    <!-- 8 Stage 3 blocks -->
+    <section class="slide blocks-slide s3" data-title="Stage 3 key blocks" aria-label="Stage 3 key blocks">
+      <header class="shead shead-stage">
+        <span class="stage-badge">Stage 3</span>
+        <h2>Key blocks<span class="shead-sub">Sprite "障礙"</span></h2>
+      </header>
+      <div class="b3-grid">
+        <figure class="panel p-spawn">
+          <figcaption><span class="col-no">1</span>The original creates clones</figcaption>
+          <div class="imgbox"><img src="assets/crop_32_spawn_full.png" alt="when green flag clicked, hide, wait 1.2 seconds, forever, if 進行中 = 1 then create clone of myself and wait pick random 3 to 3.3 seconds"></div>
+          <p class="pnote">hide → wait 1.2 seconds →<br>create a clone every <b>3 to 3.3 seconds</b></p>
+        </figure>
+        <figure class="panel p-clone">
+          <figcaption><span class="col-no col-no-p">2</span>What each clone does</figcaption>
+          <div class="clone-pair">
+            <div class="clone-piece cp-top">
+              <span class="clone-part">Top half</span>
+              <div class="imgbox"><img src="assets/crop_34a_clone_top.png" alt="Top half: when I start as a clone, switch costume to pick random 1 to 3, show, go to x: 240 y: -70, forever, if 進行中 = 1 then change x by 0 minus speed"></div>
+            </div>
+            <div class="clone-piece cp-bot">
+              <span class="clone-part">Bottom half, continues from top</span>
+              <div class="imgbox"><img src="assets/crop_34b_clone_bottom.png" alt="Bottom half: if touching 玩家 then set 進行中 to 0 and broadcast end game; if x position < -260 then delete this clone; else hide"></div>
+            </div>
+          </div>
+          <p class="pnote warn">Move left with <b>change x by (0 minus speed)</b>. Do not write only "change x by speed".</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 9 Reminders -->
+    <section class="slide remind-slide" data-title="Reminders before class" aria-label="Reminders before class">
+      <header class="shead">
+        <h2>Reminders before class</h2>
+      </header>
+      <div class="rm-grid">
+        <div class="rm-card">
+          <span class="rm-no">1</span>
+          <p class="rm-title">Class names must be exactly</p>
+          <p class="rm-big"><span class="cls">Jump</span><span class="rm-and">and</span><span class="cls">Run</span></p>
+          <p class="rm-sub">Capital J and R, the rest lowercase</p>
+        </div>
+        <div class="rm-card">
+          <span class="rm-no">2</span>
+          <p class="rm-title">The student's <b class="ext">use model</b> URL is <u>empty</u></p>
+          <p class="rm-mid"><span class="nw">Students paste the link</span><span class="nw"><b>they copied after</b></span><span class="nw"><b>training their own model</b></span></p>
+        </div>
+        <div class="rm-card">
+          <span class="rm-no">3</span>
+          <p class="rm-title">Obstacles move left</p>
+          <p class="rm-mid big2"><span class="nw">change x by</span><span class="nw">(0 minus speed)</span></p>
+          <p class="rm-sub">Do not write only<br><span class="nw">"change x by speed"</span></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<nav class="controls" id="controls" aria-label="Slide controls">
+  <button type="button" id="btnPrev" aria-label="Previous slide">‹</button>
+  <button type="button" id="btnMenu" aria-label="Contents" aria-expanded="false">Contents</button>
+  <span class="counter" id="counter">1 / 9</span>
+  <button type="button" id="btnNext" aria-label="Next slide">›</button>
+  <button type="button" id="btnFull" aria-label="Full screen" title="Full screen (F)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  <nav class="lang" aria-label="Language">
+    <a href="../" lang="zh-Hant-HK" hreflang="zh-Hant-HK">中文</a>
+    <span class="lang-current" aria-current="page">English</span>
+  </nav>
+</nav>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="menu" id="menu" hidden></div>
+<div class="hint" id="hint">← → or Space: next / previous · F: full screen</div>
+
+<script src="slides.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校園跑酷　教師簡報</title>
+<link rel="preload" href="assets/fonts/NotoSansCJKtc-Black-full.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/NotoSansCJKtc-Bold-full.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="slides.css">
+<link rel="alternate" hreflang="zh-Hant-HK" href="./">
+<link rel="alternate" hreflang="en" href="en/">
+</head>
+<body>
+<div class="viewport" id="viewport">
+  <div class="deck" id="deck">
+
+    <!-- 1 封面 -->
+    <section class="slide title-slide" data-title="封面" aria-label="封面">
+      <div class="sky" aria-hidden="true">
+        <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+      </div>
+      <div class="title-copy">
+        <p class="title-kicker">教師簡報</p>
+        <h1 class="title-main">校園跑酷</h1>
+        <p class="title-sub">AI遊戲製作課程</p>
+        <p class="title-desc">三張學生流程圖＋實機積木</p>
+        <ul class="title-stages">
+          <li class="ts1"><span>1</span>用姿勢跳起來</li>
+          <li class="ts2"><span>2</span>用造型做出跑步</li>
+          <li class="ts3"><span>3</span>障礙物出現</li>
+        </ul>
+      </div>
+      <img class="title-girl" src="assets/character_jump.png" alt="">
+    </section>
+
+    <!-- 2 總覽 -->
+    <section class="slide overview-slide" data-title="三個階段總覽" aria-label="三個階段總覽">
+      <header class="shead">
+        <h2>三個階段，三張流程圖</h2>
+      </header>
+      <div class="ov-grid">
+        <article class="ov-card ov1">
+          <div class="ov-head"><span class="ov-num">1</span><h3>用姿勢跳起來</h3></div>
+          <div class="ov-thumb"><img src="assets/stage1_jump_flowchart.png" alt="階段 1 流程圖縮圖"></div>
+          <ul class="ov-points">
+            <li>空的 <b class="ext">use model</b> 貼上<b>自己的</b>模型網址</li>
+            <li><b class="ext">when model detects Jump</b> 和鍵盤，都<b class="nw-i">廣播「跳躍」</b></li>
+          </ul>
+          <p class="ov-role">角色「玩家」</p>
+        </article>
+        <article class="ov-card ov2">
+          <div class="ov-head"><span class="ov-num">2</span><h3>用造型做出跑步</h3></div>
+          <div class="ov-thumb"><img src="assets/stage2_run_flowchart.png" alt="階段 2 流程圖縮圖"></div>
+          <ul class="ov-points">
+            <li>另開一組 <b>當綠旗被點擊</b></li>
+            <li>在地面時，<b>造型換成 Run</b> 和 <b>Run2</b> 輪流換</li>
+          </ul>
+          <p class="ov-role">角色「玩家」</p>
+        </article>
+        <article class="ov-card ov3">
+          <div class="ov-head"><span class="ov-num">3</span><h3>障礙物出現</h3></div>
+          <div class="ov-thumb"><img src="assets/stage3_obstacle_flowchart.png" alt="階段 3 流程圖縮圖"></div>
+          <ul class="ov-points">
+            <li>原身<b>隱藏</b>，不斷<br><b>建立自己的分身</b></li>
+            <li>分身 <b>x 改變（0 減 speed）</b>向左移</li>
+          </ul>
+          <p class="ov-role">角色「障礙」<span class="ov-obs"><img src="assets/obstacle_bush.png" alt=""><img src="assets/obstacle_tree.png" alt=""><img src="assets/obstacle_rock.png" alt=""></span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3 階段 1 流程圖 -->
+    <section class="slide flow-slide s1" data-title="階段 1 流程圖" aria-label="階段 1 流程圖">
+      <figure class="flow"><img src="assets/stage1_jump_flowchart.png" alt="階段 1 用姿勢跳起來 學生流程圖"></figure>
+    </section>
+
+    <!-- 4 階段 1 積木 -->
+    <section class="slide blocks-slide s1" data-title="階段 1 關鍵積木" aria-label="階段 1 關鍵積木">
+      <header class="shead shead-stage">
+        <span class="stage-badge">階段 1</span>
+        <h2>關鍵積木<span class="shead-sub">角色「玩家」</span></h2>
+      </header>
+      <div class="b1-grid">
+        <figure class="panel p-empty">
+          <figcaption><span class="step-no">A</span><span>學生檔的 <b class="ext">use model</b> 網址是空的</span><span class="tag tag-do">你來做</span></figcaption>
+          <div class="imgbox"><img src="assets/crop_11_use_model_empty.png" alt="當綠旗被點擊、use model（網址空白）、視訊設為 開啟、視訊透明度設為 80"></div>
+          <p class="pnote">把<b>自己訓練後複製的連結</b>貼進空白欄</p>
+        </figure>
+        <figure class="panel p-url">
+          <figcaption><span class="step-badge">示例</span><span>貼好網址的樣子</span></figcaption>
+          <div class="imgbox"><img src="assets/crop_14_use_model_with_url.png" alt="use model 已填入示例網址"></div>
+          <p class="pnote pnote-ex">示例網址，<b>不是</b>叫學生用這個</p>
+        </figure>
+        <figure class="panel p-detect">
+          <figcaption><span class="step-no">B</span><span>姿勢這條路</span><span class="tag tag-do">你來做</span></figcaption>
+          <div class="imgbox"><img src="assets/15_when_model_detects_jump_broadcast.png" alt="when model detects Jump 接 廣播訊息 跳躍"></div>
+          <p class="pnote">把 Class 1 改成 <b>Jump</b></p>
+        </figure>
+        <figure class="panel p-keys">
+          <figcaption><span>鍵盤後備</span><span class="tag tag-ready">已裝好</span></figcaption>
+          <div class="imgbox keys-col">
+            <img src="assets/crop_16_space.png" alt="當「空白」鍵被按下，廣播訊息 跳躍">
+            <img src="assets/crop_16_up.png" alt="當「向上」鍵被按下，廣播訊息 跳躍">
+          </div>
+        </figure>
+      </div>
+      <p class="merge-note">兩條路都<b>廣播訊息「跳躍」</b>；跳躍動作<b>已裝好</b>，不必改</p>
+    </section>
+
+    <!-- 5 階段 2 流程圖 -->
+    <section class="slide flow-slide s2" data-title="階段 2 流程圖" aria-label="階段 2 流程圖">
+      <figure class="flow"><img src="assets/stage2_run_flowchart.png" alt="階段 2 用造型做出跑步 學生流程圖"></figure>
+    </section>
+
+    <!-- 6 階段 2 積木 -->
+    <section class="slide blocks-slide s2" data-title="階段 2 關鍵積木" aria-label="階段 2 關鍵積木">
+      <header class="shead shead-stage">
+        <span class="stage-badge">階段 2</span>
+        <h2>關鍵積木<span class="shead-sub">角色「玩家」</span></h2>
+      </header>
+      <div class="b2-grid">
+        <figure class="panel p-run">
+          <figcaption><span>另開一組跑步動畫</span></figcaption>
+          <div class="imgbox"><img src="assets/24_run_loop_full.png" alt="當綠旗被點擊、等待 0.05 秒、重複無限次、如果 進行中 = 1 且 y座標 = -22 那麼、造型換成 Run、等待 0.12 秒、造型換成 Run2、等待 0.12 秒"></div>
+        </figure>
+        <ol class="callouts">
+          <li><span class="co-no">1</span><div><b>當綠旗被點擊</b> → <b>等待 0.05 秒</b> → <b>重複無限次</b></div></li>
+          <li><span class="co-no">2</span><div>只在 <b>進行中 = 1</b> 且 <b class="nw-i">y 座標 = -22</b>（在地面）<span class="nw-i">時換造型</span></div></li>
+          <li><span class="co-no">3</span><div><span class="nw-i"><b>造型換成 Run</b> → 等待 0.12 秒 →</span> <span class="nw-i"><b>造型換成 Run2</b> → 等待 0.12 秒</span></div></li>
+          <li class="co-else"><span class="co-no">否</span><div>不在地面（跳起時）：<b class="nw-i">不要切換</b>，<span class="nw-i">保持跳躍造型</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7 階段 3 流程圖 -->
+    <section class="slide flow-slide s3" data-title="階段 3 流程圖" aria-label="階段 3 流程圖">
+      <figure class="flow"><img src="assets/stage3_obstacle_flowchart.png" alt="階段 3 障礙物出現 學生流程圖，左欄原身派分身，右欄每個分身做什麼"></figure>
+    </section>
+
+    <!-- 8 階段 3 積木 -->
+    <section class="slide blocks-slide s3" data-title="階段 3 關鍵積木" aria-label="階段 3 關鍵積木">
+      <header class="shead shead-stage">
+        <span class="stage-badge">階段 3</span>
+        <h2>關鍵積木<span class="shead-sub">角色「障礙」</span></h2>
+      </header>
+      <div class="b3-grid">
+        <figure class="panel p-spawn">
+          <figcaption><span class="col-no">一</span>原身派分身</figcaption>
+          <div class="imgbox"><img src="assets/crop_32_spawn_full.png" alt="當綠旗被點擊、隱藏、等待 1.2 秒、重複無限次、如果 進行中 = 1 那麼、建立自己的分身、等待 隨機取數 3 到 3.3 秒"></div>
+          <p class="pnote">隱藏 → 等 1.2 秒 →<br>每隔 <b>3 到 3.3 秒</b>建立一個分身</p>
+        </figure>
+        <figure class="panel p-clone">
+          <figcaption><span class="col-no col-no-p">二</span>每個分身做什麼</figcaption>
+          <div class="clone-pair">
+            <div class="clone-piece cp-top">
+              <span class="clone-part">上半</span>
+              <div class="imgbox"><img src="assets/crop_34a_clone_top.png" alt="上半：當分身產生、造型換成 隨機取數 1 到 3、顯示、定位到 x: 240 y: -70、重複無限次、如果 進行中 = 1 那麼、x 改變 0 - speed"></div>
+            </div>
+            <div class="clone-piece cp-bot">
+              <span class="clone-part">下半，接上半</span>
+              <div class="imgbox"><img src="assets/crop_34b_clone_bottom.png" alt="下半：如果 碰到 玩家？那麼 變數 進行中 設為 0、廣播訊息 end game；如果 x座標 < -260 那麼 分身刪除；否則 隱藏"></div>
+            </div>
+          </div>
+          <p class="pnote warn">向左移是 <b>x 改變（0 減 speed）</b>，不要只寫「x 改變 speed」</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 9 小提醒 -->
+    <section class="slide remind-slide" data-title="上課前小提醒" aria-label="上課前小提醒">
+      <header class="shead">
+        <h2>上課前小提醒</h2>
+      </header>
+      <div class="rm-grid">
+        <div class="rm-card">
+          <span class="rm-no">1</span>
+          <p class="rm-title">類別名必須正好是</p>
+          <p class="rm-big"><span class="cls">Jump</span><span class="rm-and">和</span><span class="cls">Run</span></p>
+          <p class="rm-sub">J、R 大寫，其餘小寫</p>
+        </div>
+        <div class="rm-card">
+          <span class="rm-no">2</span>
+          <p class="rm-title">學生的 <b class="ext">use model</b> 網址是<u>空的</u></p>
+          <p class="rm-mid"><span class="nw">由學生貼上<b>自己</b></span><br><span class="nw"><b>訓練後複製</b>的連結</span></p>
+        </div>
+        <div class="rm-card">
+          <span class="rm-no">3</span>
+          <p class="rm-title">障礙向左移</p>
+          <p class="rm-mid big2"><span class="nw">x 改變</span><span class="nw">（0 減 speed）</span></p>
+          <p class="rm-sub">不要只寫<br><span class="nw">「x 改變 speed」</span></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<nav class="controls" id="controls" aria-label="簡報控制">
+  <button type="button" id="btnPrev" aria-label="上一頁">‹</button>
+  <button type="button" id="btnMenu" aria-label="目錄" aria-expanded="false">目錄</button>
+  <span class="counter" id="counter">1 / 9</span>
+  <button type="button" id="btnNext" aria-label="下一頁">›</button>
+  <button type="button" id="btnFull" aria-label="全螢幕" title="全螢幕（F）"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  <nav class="lang" aria-label="語言">
+    <span class="lang-current" aria-current="page">中文</span>
+    <a href="en/" lang="en" hreflang="en">English</a>
+  </nav>
+</nav>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="menu" id="menu" hidden></div>
+<div class="hint" id="hint">← → 或空白鍵翻頁　·　F 全螢幕</div>
+
+<script src="slides.js"></script>
+</body>
+</html>
