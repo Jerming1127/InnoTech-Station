@@ -151,7 +151,7 @@
             <li><strong>1.2 sec</strong><span>Wait at the start</span></li>
             <li><strong>speed 6</strong><span>Speed at the start</span></li>
             <li><strong>+1 every 5 sec</strong><span>Then it keeps speeding up</span></li>
-            <li><strong>speed &gt; 9</strong><span>The game ends even if no obstacle hits you</span></li>
+            <li><strong>speed &gt; 10</strong><span>After you hit an obstacle, and <code>speed</code> is above 10, the girl says 「遊戲結束！」</span></li>
           </ul>
         </article>
 
@@ -612,7 +612,7 @@
               </div>
               <div>
                 <dt>Done when</dt>
-                <dd>It jumps, it runs and there are obstacles. If you hit an obstacle, or <code>speed</code> goes above 9, the game-over screen appears.</dd>
+                <dd>It jumps, it runs and there are obstacles. If you hit an obstacle, the game-over screen appears.</dd>
               </div>
             </dl>
             <p class="banner-dl"><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">Download this file</a></p>
@@ -624,7 +624,7 @@
             <span class="no">1</span>
             <h3>Press the green flag to start</h3>
           </div>
-          <p class="say">Look at the top left: 「已堅持秒數」 (seconds survived) and <code>speed</code>. <code>speed</code> starts at 6 and goes up by 1 every 5 seconds. When <code>speed</code> is greater than 9, the game ends even if you don’t hit an obstacle.</p>
+          <p class="say">Look at the top left: 「已堅持秒數」 (seconds survived) and <code>speed</code>. <code>speed</code> starts at 6 and goes up by 1 every 5 seconds. After you hit an obstacle, 「進行中」 becomes 0. Only when 「進行中」 = 0 and <code>speed</code> is greater than 10 does the character say 「遊戲結束！」 (Game over!).</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="Game in progress: in front of the campus building, a girl in a blue school uniform runs on the grass. Top left, 「已堅持秒數」 shows 0 and speed shows 6."></div>
           </figure>
@@ -638,7 +638,7 @@
           <p class="say">While you play, check: does it jump? Does it run on the ground? Do obstacles come in from the right? Does the game-over screen appear?</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/41_game_over.png" width="722" height="540" alt="Game over screen: a girl in a blue school uniform waves. The sign in the middle says 「遊戲結束！再按綠旗重新開始」 (Game over! Press the green flag to start again). Top left, the score is 3 and speed is 10."></div>
-            <figcaption>You see this screen when you hit an obstacle, or when <code>speed</code> is greater than 9.</figcaption>
+            <figcaption>You see this screen when you hit an obstacle.</figcaption>
           </figure>
         </article>
       </section>
