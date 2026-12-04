@@ -150,7 +150,7 @@
             <li><strong>1.2 秒</strong><span>開頭先等待</span></li>
             <li><strong>speed 6</strong><span>開始時的速度</span></li>
             <li><strong>每 5 秒 +1</strong><span>之後不斷加速</span></li>
-            <li><strong>speed &gt; 9</strong><span>就算沒撞到也會結束</span></li>
+            <li><strong>speed &gt; 10</strong><span>撞到障礙後，而且 speed 大於 10，才會說「遊戲結束！」</span></li>
           </ul>
         </article>
 
@@ -611,7 +611,7 @@
               </div>
               <div>
                 <dt>成功</dt>
-                <dd>會跳、會跑、有障礙；撞到障礙或 speed 大於 9，會出現結束畫面。</dd>
+                <dd>會跳、會跑、有障礙；撞到障礙，會出現結束畫面。</dd>
               </div>
             </dl>
             <p class="banner-dl"><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">下載這個檔</a></p>
@@ -623,7 +623,7 @@
             <span class="no">1</span>
             <h3>按綠旗開始</h3>
           </div>
-          <p class="say">留意左上角的「已堅持秒數」和 speed。speed 開頭是 6，每 5 秒加 1。當 speed 大於 9，就算沒撞到障礙，遊戲也會結束。</p>
+          <p class="say">留意左上角的「已堅持秒數」和 speed。speed 開頭是 6，每 5 秒加 1。撞到障礙後，「進行中」會變成 0。要「進行中」= 0 而且 speed 大於 10，角色才會說「遊戲結束！」。</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="遊戲進行中：校園大樓前，穿藍色校服的女生在草地上跑步，左上角已堅持秒數為 0，speed 為 6"></div>
           </figure>
@@ -637,7 +637,7 @@
           <p class="say">試玩時看：會不會跳、地面會不會跑步、障礙會不會從右邊出來、結束畫面會不會出現。</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/41_game_over.png" width="722" height="540" alt="遊戲結束畫面：穿藍色校服的女生揮手，中央牌子寫着「遊戲結束！再按綠旗重新開始」，左上角分數為 3，speed 為 10"></div>
-            <figcaption>撞到障礙，或 speed 大於 9 時會看到這個畫面。</figcaption>
+            <figcaption>撞到障礙時會看到這個畫面。</figcaption>
           </figure>
         </article>
       </section>
