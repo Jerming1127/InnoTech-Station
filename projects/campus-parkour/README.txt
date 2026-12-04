@@ -17,3 +17,4 @@ Student web tutorial
 
 The student tutorial (index.html, styles.css, images/) is at:
   https://innotech.jerming.uk/projects/campus-parkour/
+English: https://innotech.jerming.uk/projects/campus-parkour/en/
