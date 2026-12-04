@@ -11,3 +11,9 @@ load them with ?project= and a direct file URL.
 
 After merge, each file is at:
   https://innotech.jerming.uk/projects/campus-parkour/<filename>.sb3
+
+Student web tutorial
+====================
+
+The student tutorial (index.html, styles.css, images/) is at:
+  https://innotech.jerming.uk/projects/campus-parkour/

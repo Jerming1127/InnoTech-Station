@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校園跑酷　學生網頁教程</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到教程</a>
+
+  <header class="top">
+    <a class="brand" href="#top">校園跑酷</a>
+    <nav aria-label="階段">
+      <ul class="stages-top">
+        <li><a href="#prep"><span class="bib bib--prep">0</span>準備</a></li>
+        <li><a href="#jump"><span class="bib bib--jump">1</span>跳躍</a></li>
+        <li><a href="#run"><span class="bib bib--run">2</span>跑步</a></li>
+        <li><a href="#obs"><span class="bib bib--obs">3</span>障礙</a></li>
+        <li><a href="#play"><span class="bib bib--full">玩</span>完整版</a></li>
+        <li><a href="#faq"><span class="bib bib--faq">問</span>問題</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <main id="main">
+
+      <section class="hero" id="top">
+        <h1>校園跑酷</h1>
+        <p class="lead">用姿勢讓角色跳起來，再加跑步和障礙。</p>
+        <ul class="meta">
+          <li>小四至小六</li>
+          <li>約 45 分鐘</li>
+          <li>姿勢專案 + Playground</li>
+        </ul>
+        <div class="hero-shots">
+          <figure>
+            <img src="images/40_stage_play.png" width="700" height="549" alt="遊戲進行中：彩虹外牆的校園大樓前，穿藍色校服的女生在草地上跑步，左上角已堅持秒數為 0，speed 為 6">
+            <figcaption>進行中</figcaption>
+          </figure>
+          <figure>
+            <img src="images/41_game_over.png" width="722" height="540" alt="遊戲結束畫面：穿藍色校服的女生在校園中庭揮手，中央奶油色牌子寫着「遊戲結束！再按綠旗重新開始」">
+            <figcaption>遊戲結束</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ========== 準備 ========== -->
+      <section class="stage stage--prep" id="prep">
+        <header class="banner banner--prep">
+          <p class="banner-no">0</p>
+          <div>
+            <h2>準備</h2>
+            <dl class="tickets">
+              <div>
+                <dt>打開</dt>
+                <dd>稍後階段 1 用 <span class="mono">01_階段1_學生版.sb3</span>。現在先設介面、訓練模型。</dd>
+              </div>
+              <div>
+                <dt>目標</dt>
+                <dd>把 Playground 設成繁體中文，打開學生檔，並訓練自己的姿勢模型。</dd>
+              </div>
+              <div>
+                <dt>成功</dt>
+                <dd>已複製自己的模型連結，並關掉 Teachable Machine 的鏡頭。</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--prep" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--prep" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">下載這個檔</a></p>
+          </div>
+        </header>
+
+        <article class="plate" id="prep-files">
+          <h3>三份學生檔，一路加進去</h3>
+          <p class="say">請用 MIT RAISE Playground 開啟，不要用普通 Scratch。按「在 Playground 開啟」，就會直接打開該階段的檔。若要先存到電腦，再按「下載」，然後用「檔案」→「從你的電腦挑選」。</p>
+          <table class="cumul">
+            <caption>階段 1 欠跳躍、跑步、障礙；之後每一份都把上一階段的答案裝好。</caption>
+            <thead>
+              <tr>
+                <th>打開這個檔</th>
+                <th>跳躍</th>
+                <th>跑步</th>
+                <th>障礙</th>
+                <th>開啟</th>
+                <th>下載</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="mono">01_階段1_學生版.sb3</span></th>
+                <td><span class="mark mark--do">要做</span></td>
+                <td><span class="mark mark--no">還未</span></td>
+                <td><span class="mark mark--no">還未</span></td>
+              
+                <td><a class="btn-dl btn-dl--jump" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">開啟</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--jump" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">下載</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">02_階段2_學生版.sb3</span></th>
+                <td><span class="mark mark--yes">已有</span></td>
+                <td><span class="mark mark--do">要做</span></td>
+                <td><span class="mark mark--no">還未</span></td>
+              
+                <td><a class="btn-dl btn-dl--run" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/02_stage2_student.sb3" target="_blank" rel="noopener">開啟</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--run" href="https://drive.google.com/uc?export=download&id=16BytiX2nMMlnnX0EGVPki07Y-aHPc_xh" download="02_階段2_學生版.sb3">下載</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">03_階段3_學生版.sb3</span></th>
+                <td><span class="mark mark--yes">已有</span></td>
+                <td><span class="mark mark--yes">已有</span></td>
+                <td><span class="mark mark--do">要做</span></td>
+              
+                <td><a class="btn-dl btn-dl--obs" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/03_stage3_student.sb3" target="_blank" rel="noopener">開啟</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--obs" href="https://drive.google.com/uc?export=download&id=1784d89Otu3SDwbNakIW82AuBVwI-7BQA" download="03_階段3_學生版.sb3">下載</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">00_完整版.sb3</span></th>
+                <td colspan="3"><span class="mark mark--all">整個遊戲都在</span></td>
+              
+                <td><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">開啟</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">下載</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <ul class="built" aria-label="三份學生檔都已經裝好">
+            <li>玩家／地面／障礙</li>
+            <li>造型 Run · Run2 · Jump</li>
+            <li>跳躍弧線</li>
+            <li>鍵盤跳躍</li>
+            <li>計分與加速</li>
+            <li>地面捲動</li>
+            <li>完結畫面</li>
+            <li>use model（網址是空的）</li>
+          </ul>
+        </article>
+
+        <article class="plate" id="prep-numbers">
+          <h3>遊戲裏的數字</h3>
+          <ul class="chips">
+            <li><strong>3–3.3 秒</strong><span>障礙出現的間隔</span></li>
+            <li><strong>1.2 秒</strong><span>開頭先等待</span></li>
+            <li><strong>speed 6</strong><span>開始時的速度</span></li>
+            <li><strong>每 5 秒 +1</strong><span>之後不斷加速</span></li>
+            <li><strong>speed &gt; 9</strong><span>就算沒撞到也會結束</span></li>
+          </ul>
+        </article>
+
+        <article class="step" id="prep-lang">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>設成繁體中文</h3>
+          </div>
+          <p class="say">打開 <a href="https://playground.raise.mit.edu/create/">playground.raise.mit.edu/create/</a>，按球體圖示，在清單最下方選「繁體中文」。</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/00_language_menu.png" width="540" height="898" alt="Playground 頂部球體圖示已打開語言清單，最下方的「繁體中文」被藍色選取"></div>
+            <figcaption>清單裏沒有單獨的「香港」項目。頂部有些英文選單是正常的。</figcaption>
+          </figure>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/01_home_zh.png" width="1920" height="1078" alt="已切換成繁體中文的 Playground 新專案：左邊是程式、造型、音效分頁和中文積木分類，右邊舞台上是預設的橙色精靈 Sprite1"></div>
+            <figcaption>左邊應看到程式、造型、音效，以及動作、外觀等分類。普通積木是中文；「視訊偵測」裏的 use model、when model detects 仍是英文，這是正常的。「造型換成」在「外觀」分類。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-open">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>從電腦開啟學生檔</h3>
+          </div>
+          <p class="say">按「在 Playground 開啟」，階段 1 會自己載入，可跳到下一步。若是先下載，按「檔案」→「從你的電腦挑選」，階段 1 選 <span class="mono">01_階段1_學生版.sb3</span>。</p>
+          <p class="banner-dl"><a class="btn-dl btn-dl--prep" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--prep" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">下載這個檔</a></p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/02_file_menu.png" width="799" height="357" alt="Playground 的檔案選單打開，裏面有新建專案、從你的電腦挑選、下載到你的電腦"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-loaded">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>檢查學生檔已載入</h3>
+          </div>
+          <p class="say">專案名稱變成 01_階段1_學生版；角色有「玩家」「地面」「障礙」。玩家 x −130、y −22、尺寸 35；speed 開頭是 6。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/10_stage1_loaded_player.png" width="1920" height="1078" alt="階段 1 學生檔已載入：頂部專案名稱為 01_階段1_學生版，已選取角色玩家，綠旗積木最上面是空的 use model，右邊舞台是校園草地，speed 顯示 6"></div>
+            <figcaption>use model 已在，但網址是空的。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-pose">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>選「姿勢專案」</h3>
+          </div>
+          <p class="say">打開 <a href="https://teachablemachine.withgoogle.com">teachablemachine.withgoogle.com</a>。右下角可改成「中文（台灣）」。按「姿勢專案」，不要選圖片或音訊。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/07_choose_pose_project.png" width="1920" height="1072" alt="Teachable Machine 新增專案頁，紅圈圈起最右邊的姿勢專案；右邊語言為中文（台灣）"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-names">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>類別名改成 Jump 和 Run</h3>
+          </div>
+          <p class="say">按鉛筆圖示改名。必須正好是 Jump 和 Run，連大小寫都要一樣。</p>
+          <div class="flag flag--badge">不要寫成 jump、JUMP 或「跳躍」。名稱不一樣，Playground 就偵測不到。</div>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/06_class_names_jump_run.png" width="950" height="750" alt="兩個類別名稱已改成 Jump 和 Run，紅圈分別圈起這兩個名稱"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-cam">
+          <div class="step-hd">
+            <span class="no">6</span>
+            <h3>打開網路攝影機</h3>
+          </div>
+          <p class="say">先在 Jump 那一欄按「網路攝影機」。瀏覽器若詢問，請允許。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/05_webcam_buttons_zh.png" width="1400" height="750" alt="Jump 和 Run 兩欄裏，標示為「網路攝影機」的淺藍色按鈕被紅圈圈起"></div>
+            <figcaption>拍完 Jump，停止鏡頭後再打開 Run。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-samples">
+          <div class="step-hd">
+            <span class="no">7</span>
+            <h3>拍攝 Jump 和 Run 的樣本</h3>
+          </div>
+          <p class="say">對着鏡頭跳起來，為 Jump 多拍一些。再為 Run 打開鏡頭，站着或原地踏步，不要跳。兩邊分別愈明顯愈好。</p>
+        </article>
+
+        <article class="step" id="prep-train">
+          <div class="step-hd">
+            <span class="no">8</span>
+            <h3>訓練模型</h3>
+          </div>
+          <p class="say">按「訓練模型」。訓練時不要換分頁。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/04_training_in_progress.png" width="1881" height="911" alt="Teachable Machine 正在訓練：紅圈圈起中間 Training 進度，頂部有 Don’t switch tabs 提示"></div>
+            <figcaption>圖是英文介面，按鈕位置相同。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-export">
+          <div class="step-hd">
+            <span class="no">9</span>
+            <h3>預覽後匯出</h3>
+          </div>
+          <p class="say">對着鏡頭試 Jump 和 Run。可以了，再按 Export Model。中文介面會寫成「匯出模型」。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/03_preview_export_model.png" width="1885" height="909" alt="訓練完成後的畫面：紅圈圈起右上角 Preview 和 Export Model，預覽中 Jump 顯示 100%"></div>
+            <figcaption>圖是英文介面，按鈕位置相同。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-upload">
+          <div class="step-hd">
+            <span class="no">10</span>
+            <h3>上傳模型</h3>
+          </div>
+          <p class="say">選 Upload (shareable link)，再按 Upload my model。</p>
+          <div class="flag flag--plaque">圖中是尚未上傳的佔位網址，不能用。等到出現 Copy 和完整網址。</div>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/02_export_upload_model.png" width="1874" height="892" alt="匯出視窗已選取 Upload shareable link，紅圈圈起 Upload my model；Your sharable link 下面仍顯示佔位網址"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-copy">
+          <div class="step-hd">
+            <span class="no">11</span>
+            <h3>複製你自己的連結</h3>
+          </div>
+          <p class="say">按 Copy。網址開頭是 https://teachablemachine.withgoogle.com/models/，結尾通常有 /。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/01_export_copy_link.png" width="1872" height="891" alt="匯出視窗已出現完整的 teachablemachine 共用連結和 Copy 按鈕，紅圈圈起 Copy"></div>
+            <figcaption>圖中網址只是示例，請複製你自己的那一條。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-closecam">
+          <div class="step-hd">
+            <span class="no">12</span>
+            <h3>先關掉鏡頭</h3>
+          </div>
+          <p class="say">回到 Playground 之前，先停止或關掉 Teachable Machine 的鏡頭（或該分頁）。</p>
+          <div class="flag flag--badge">同一時間通常只能有一個網站使用鏡頭。不關掉的話，Playground 可能打不開視訊。</div>
+        </article>
+      </section>
+
+      <!-- ========== 階段 1 跳躍 ========== -->
+      <section class="stage stage--jump" id="jump">
+        <header class="banner banner--jump">
+          <p class="banner-no">1</p>
+          <div>
+            <h2>階段 1　跳躍</h2>
+            <dl class="tickets">
+              <div>
+                <dt>打開</dt>
+                <dd><span class="mono">01_階段1_學生版.sb3</span>，選角色「玩家」、左邊的「程式」分頁。</dd>
+              </div>
+              <div>
+                <dt>目標</dt>
+                <dd>貼上自己的模型網址，並在偵測到 Jump 時廣播「跳躍」。</dd>
+              </div>
+              <div>
+                <dt>成功</dt>
+                <dd>空白鍵或 Jump 姿勢都能讓角色跳起來。</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--jump" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--jump" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">下載這個檔</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="jump-empty">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>找到空的 use model</h3>
+          </div>
+          <p class="say">綠旗積木最上面，use model 的格子是空的。外掛積木是英文，這是正常的。</p>
+          <div class="flag flag--sky">空網址按綠旗出現 404 或 undefinedmodel.json，是正常的。貼好再按一次綠旗就會消失。</div>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/11_use_model_empty.png" width="665" height="748" alt="綠色 use model 積木的網址格子是空的，上面是當綠旗被點擊，下面是視訊設為開啟"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-paste">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>貼上你自己的網址</h3>
+          </div>
+          <p class="say">把複製的連結貼進 use model。「視訊設為開啟」和透明度 80 已裝好，不用改。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/10_paste_model_url.png" width="1898" height="906" alt="Playground 中 use model 積木的網址欄被紅圈圈起，已貼上一條 teachablemachine 模型連結作為示例"></div>
+            <figcaption>圖中網址只是示例，請貼你自己的連結。</figcaption>
+          </figure>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/14_use_model_with_url.png" width="680" height="320" alt="綠旗積木組的 use model 已填上開頭為 teachablemachine.withgoogle.com/models 的網址，作為完成後樣子的示例"></div>
+            <figcaption>這是完成後的樣子，同樣只是示例。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-class">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>把 Class 1 改成 Jump</h3>
+          </div>
+          <p class="say">按左邊最下面的「視訊偵測」，找到 when model detects，把 Class 1 改成 Jump，再拖到程式區空白處，不要接在綠旗下面。</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/12_tm_palette.png" width="520" height="834" alt="左邊積木分類最下方已選取「視訊偵測」，調色盤裏可見 use model、when model detects 等英文外掛積木"></div>
+          </figure>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/09_tm_palette_steps.png" width="1099" height="660" alt="左邊視訊偵測分類被標示為步驟 1，when model detects 的下拉選單改成 Jump 為步驟 2，已拖到程式區的積木為步驟 3"></div>
+            <figcaption>1 選分類 → 2 改成 Jump → 3 拖到程式區。不要選 Run。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-broadcast">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>接上「廣播訊息　跳躍」</h3>
+          </div>
+          <p class="say">到「事件」分類，把「廣播訊息」接到 when model detects Jump 下面，訊息選已有的「跳躍」。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/08_broadcast_jump_blocks.png" width="1321" height="736" alt="事件分類被紅圈圈起，廣播訊息跳躍積木以紅箭嘴指出，已接在 when model detects Jump 下面"></div>
+          </figure>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/15_when_model_detects_jump_broadcast.png" width="680" height="150" alt="when model detects Jump 下面接上中文積木「廣播訊息　跳躍」"></div>
+            <figcaption>上面是英文，下面是中文，兩塊要接在一起。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-keys">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>鍵盤後備已裝好</h3>
+          </div>
+          <p class="say">空白鍵和向上鍵已經會廣播「跳躍」，不用再砌。鏡頭還未就緒時，也可以先按鍵試跳。</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/16_keyboard_fallback.png" width="340" height="235" alt="積木組：當空白鍵被按下，下面接廣播訊息跳躍"></div>
+          </figure>
+        </article>
+
+        <article class="check" id="jump-test">
+          <h3>怎樣算成功</h3>
+          <ul>
+            <li>use model 裏是你自己的完整網址。</li>
+            <li>按綠旗，等模型載入出現綠色剔號，再開始做動作。</li>
+            <li>空白鍵或向上鍵應會跳；Jump 姿勢也應會跳。</li>
+            <li>做 Run 時不應一直跳個不停。</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== 階段 2 跑步造型 ========== -->
+      <section class="stage stage--run" id="run">
+        <header class="banner banner--run">
+          <p class="banner-no">2</p>
+          <div>
+            <h2>階段 2　跑步造型</h2>
+            <dl class="tickets">
+              <div>
+                <dt>打開</dt>
+                <dd><span class="mono">02_階段2_學生版.sb3</span>。階段 1 的答案已經在裏面。</dd>
+              </div>
+              <div>
+                <dt>目標</dt>
+                <dd>用造型 Run 和 Run2，讓角色在地面跑步。</dd>
+              </div>
+              <div>
+                <dt>成功</dt>
+                <dd>在地面會擺腳；跳到空中時不會繼續擺。</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--run" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/02_stage2_student.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--run" href="https://drive.google.com/uc?export=download&id=16BytiX2nMMlnnX0EGVPki07Y-aHPc_xh" download="02_階段2_學生版.sb3">下載這個檔</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="run-costumes">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>確認三個造型</h3>
+          </div>
+          <p class="say">選「玩家」，打開「造型」分頁。看完回到「程式」。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/20_costumes_tab.png" width="1190" height="915" alt="玩家的造型分頁：左邊列出 Run、Run2、Jump 三個造型，中間是開腳跑步的藍色校服女生"></div>
+            <figcaption>Run 開腳、Run2 合腳、Jump 跳起。不用自己畫。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="run-looks">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>「造型換成」在「外觀」</h3>
+          </div>
+          <p class="say">打開左邊的「外觀」分類，找到「造型換成」。</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/22_looks_palette.png" width="430" height="940" alt="左邊已選取外觀分類，調色盤裏可見紫色的「造型換成」等積木"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="run-missing">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>還缺少跑步迴圈</h3>
+          </div>
+          <p class="say">你會看到階段 1 的跳躍積木，但還沒有跑步迴圈。</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/21_stage2_code_missing_run.png" width="705" height="690" alt="階段 2 程式區可見階段 1 的積木：when model detects Jump 會廣播跳躍，但還沒有跑步迴圈"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="run-ground">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>只在地面才跑步</h3>
+          </div>
+          <p class="say">在「重複無限次」裏加「如果」：進行中 = 1，而且 y 座標 = −22。</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/23_run_loop_condition.png" width="570" height="82" alt="如果積木的條件是進行中等於 1，且 y 座標等於負 22，裏面接着是造型換成 Run"></div>
+            <figcaption>這樣跳到半空時就不會繼續擺腳。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="run-full">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>對照完整跑步迴圈</h3>
+          </div>
+          <p class="say">當綠旗被點擊；等待 0.05 秒；重複無限次；如果上述條件，造型換成 Run，等 0.12 秒，換成 Run2，再等 0.12 秒。</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/24_run_loop_full.png" width="570" height="490" alt="完整跑步迴圈：當綠旗被點擊，等待 0.05 秒，重複無限次；如果進行中等於 1 且 y 座標等於負 22，就把造型換成 Run，等待 0.12 秒，再換成 Run2，再等待 0.12 秒"></div>
+          </figure>
+        </article>
+
+        <article class="check" id="run-test">
+          <h3>怎樣算成功</h3>
+          <ul>
+            <li>在地面時，造型在 Run 和 Run2 之間來回換。</li>
+            <li>跳到空中時，不應該繼續來回換。</li>
+            <li>落地後，才再開始跑步動畫。</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== 階段 3 障礙物 ========== -->
+      <section class="stage stage--obs" id="obs">
+        <header class="banner banner--obs">
+          <p class="banner-no">3</p>
+          <div>
+            <h2>階段 3　障礙物</h2>
+            <dl class="tickets">
+              <div>
+                <dt>打開</dt>
+                <dd><span class="mono">03_階段3_學生版.sb3</span>，選角色「障礙」。階段 1 和 2 的答案已經在裏面。</dd>
+              </div>
+              <div>
+                <dt>目標</dt>
+                <dd>讓「障礙」不斷產生分身，向左移動，碰到玩家就結束。</dd>
+              </div>
+              <div>
+                <dt>成功</dt>
+                <dd>障礙從右邊出現、向左走；碰到玩家會結束。</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--obs" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/03_stage3_student.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--obs" href="https://drive.google.com/uc?export=download&id=1784d89Otu3SDwbNakIW82AuBVwI-7BQA" download="03_階段3_學生版.sb3">下載這個檔</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="obs-note">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>開始前只有說明</h3>
+          </div>
+          <p class="say">程式區裏只有黃色備註，還沒有產生分身的積木。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/30_obstacle_selected.png" width="1290" height="920" alt="已選取角色「障礙」，程式區只有一則黃色說明備註，還沒有產生分身的積木"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-spawn">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>產生分身的積木組</h3>
+          </div>
+          <p class="say">當綠旗被點擊；隱藏；等待 1.2 秒；重複無限次；如果 進行中 = 1，建立自己的分身，再等待隨機取數 3 到 3.3 秒。</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/32_spawn_full.png" width="630" height="650" alt="障礙的產生積木組：當綠旗被點擊、隱藏、等待 1.2 秒，重複無限次裏若進行中等於 1，就建立自己的分身，並等待隨機取數 3 到 3.3 秒"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-wait">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>等待 3 到 3.3 秒</h3>
+          </div>
+          <p class="say">「等待」裏面是隨機取數 3 到 3.3。兩個數字請寫成 3 和 3.3。</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/31_wait_random_3_3.3.png" width="450" height="140" alt="等待積木的特寫：裏面是隨機取數 3 到 3.3 秒"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-top">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>分身的上半</h3>
+          </div>
+          <p class="say">當分身產生時：造型換成隨機取數 1 到 3；顯示；定位到 x 240、y −70；重複無限次；如果 進行中 = 1，就 x 改變（0 − speed）。</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/34a_clone_top.png" width="500" height="550" alt="當分身產生：造型換成隨機取數 1 到 3、顯示、定位到 x 240 y 負 70，重複無限次裏若進行中等於 1，則 x 改變為 0 減 speed"></div>
+            <figcaption>分身從畫面右邊（x = 240、y = −70）出現，再向左移動。</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-speed">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>最容易寫錯：x 改變（0 減 speed）</h3>
+          </div>
+          <p class="say">正確是 x 改變（0 − speed）。先拿「0 − 0」，左邊填 0，右邊放 speed，再整塊放進「x 改變」。</p>
+          <div class="flag flag--track">不要只寫「x 改變 speed」，否則障礙會向右走。</div>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/33_changex_0_minus_speed.png" width="480" height="210" alt="特寫：在如果進行中等於 1 裏面，藍色的 x 改變積木放着綠色的 0 減 speed"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-bottom">
+          <div class="step-hd">
+            <span class="no">6</span>
+            <h3>分身的下半</h3>
+          </div>
+          <p class="say">如果碰到「玩家」，把進行中設為 0，並廣播 end game。如果 x 小於 −260，分身刪除。遊戲不在進行中，就隱藏。</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/34b_clone_bottom.png" width="500" height="680" alt="分身積木下半：如果碰到玩家，就把進行中設為 0，並廣播訊息 end game；如果 x 座標小於負 260，就分身刪除；否則隱藏"></div>
+          </figure>
+        </article>
+
+        <article class="check" id="obs-test">
+          <h3>怎樣算成功</h3>
+          <ul>
+            <li>按綠旗後，原身的障礙應先隱藏。</li>
+            <li>約 1.2 秒後，分身從右邊出現，向左移動。</li>
+            <li>每隔大約 3 到 3.3 秒，再出現下一個。</li>
+            <li>碰到障礙時，應看到「遊戲結束！」。</li>
+            <li>若向右走或不動，檢查是不是寫成「x 改變（0 − speed）」。</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== 完整版試玩 ========== -->
+      <section class="stage stage--full" id="play">
+        <header class="banner banner--full">
+          <p class="banner-no">玩</p>
+          <div>
+            <h2>完整版　試玩</h2>
+            <dl class="tickets">
+              <div>
+                <dt>打開</dt>
+                <dd><span class="mono">00_完整版.sb3</span>，或自己做完的檔。</dd>
+              </div>
+              <div>
+                <dt>目標</dt>
+                <dd>從頭試玩整個遊戲。</dd>
+              </div>
+              <div>
+                <dt>成功</dt>
+                <dd>會跳、會跑、有障礙；撞到障礙或 speed 大於 9，會出現結束畫面。</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">在 Playground 開啟</a> <a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">下載這個檔</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="play-go">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>按綠旗開始</h3>
+          </div>
+          <p class="say">留意左上角的「已堅持秒數」和 speed。speed 開頭是 6，每 5 秒加 1。當 speed 大於 9，就算沒撞到障礙，遊戲也會結束。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="遊戲進行中：校園大樓前，穿藍色校服的女生在草地上跑步，左上角已堅持秒數為 0，speed 為 6"></div>
+          </figure>
+        </article>
+
+        <article class="step" id="play-over">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>遊戲結束後，再按綠旗</h3>
+          </div>
+          <p class="say">試玩時看：會不會跳、地面會不會跑步、障礙會不會從右邊出來、結束畫面會不會出現。</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/41_game_over.png" width="722" height="540" alt="遊戲結束畫面：穿藍色校服的女生揮手，中央牌子寫着「遊戲結束！再按綠旗重新開始」，左上角分數為 3，speed 為 10"></div>
+            <figcaption>撞到障礙，或 speed 大於 9 時會看到這個畫面。</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- ========== FAQ ========== -->
+      <section class="faq" id="faq">
+        <h2>常見問題</h2>
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3>空網址出現 404？</h3>
+            <p>正常。貼上自己的網址後，再按一次綠旗。</p>
+          </article>
+          <article class="faq-card">
+            <h3>類別名不對？</h3>
+            <p>必須正好是 Jump 和 Run，連大小寫都要一樣。</p>
+          </article>
+          <article class="faq-card">
+            <h3>Playground 打不開鏡頭？</h3>
+            <p>先關掉 Teachable Machine 的網路攝影機或該分頁。</p>
+          </article>
+          <article class="faq-card">
+            <h3>障礙方向不對？</h3>
+            <p>「x 改變」必須是（0 − speed），也就是 0 減 speed。</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <nav class="lane" aria-label="階段">
+      <p class="lane-title">階段</p>
+      <ol>
+        <li><a href="#prep"><span class="bib bib--prep">0</span>準備</a></li>
+        <li><a href="#jump"><span class="bib bib--jump">1</span>跳躍</a></li>
+        <li><a href="#run"><span class="bib bib--run">2</span>跑步</a></li>
+        <li><a href="#obs"><span class="bib bib--obs">3</span>障礙</a></li>
+        <li><a href="#play"><span class="bib bib--full">玩</span>完整版</a></li>
+        <li><a href="#faq"><span class="bib bib--faq">問</span>問題</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <footer class="foot">
+    <p>45 分鐘小學編程工作坊・校園跑酷（Teachable Machine 姿勢專案 + MIT RAISE Playground）</p>
+  </footer>
+
+  <script>
+  (function () {
+    const ids = ["top", "prep", "jump", "run", "obs", "play", "faq"];
+    const links = document.querySelectorAll('.lane a, .stages-top a');
+    const map = new Map();
+    links.forEach((a) => {
+      const id = (a.getAttribute("href") || "").replace("#", "");
+      if (!map.has(id)) map.set(id, []);
+      map.get(id).push(a);
+    });
+
+    const setHere = (id) => {
+      links.forEach((a) => a.classList.remove("is-here"));
+      (map.get(id) || []).forEach((a) => a.classList.add("is-here"));
+    };
+
+    const observed = ids
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    if (!("IntersectionObserver" in window) || !observed.length) return;
+
+    const io = new IntersectionObserver((entries) => {
+      const vis = entries
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      if (vis[0] && vis[0].target.id !== "top") setHere(vis[0].target.id);
+      else if (vis[0]) setHere("prep");
+    }, { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.15, 0.4, 0.7] });
+
+    observed.forEach((el) => io.observe(el));
+  })();
+  </script>
+</body>
+</html>
