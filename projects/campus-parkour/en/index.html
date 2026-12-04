@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Parkour · Student Tutorial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="zh-Hant-HK" href="../">
+  <link rel="alternate" hreflang="en" href="./">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the tutorial</a>
+
+  <header class="top">
+    <a class="brand" href="#top">Campus Parkour</a>
+    <nav class="stages-nav" aria-label="Stages">
+      <ul class="stages-top">
+        <li><a href="#prep"><span class="bib bib--prep">0</span>Prep</a></li>
+        <li><a href="#jump"><span class="bib bib--jump">1</span>Jump</a></li>
+        <li><a href="#run"><span class="bib bib--run">2</span>Run</a></li>
+        <li><a href="#obs"><span class="bib bib--obs">3</span>Obstacles</a></li>
+        <li><a href="#play"><span class="bib bib--full" aria-hidden="true">▶</span>Play</a></li>
+        <li><a href="#faq"><span class="bib bib--faq">?</span>FAQ</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <a href="../" lang="zh-Hant-HK" hreflang="zh-Hant-HK">中文</a>
+      <span class="lang-current" aria-current="page">English</span>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <main id="main">
+
+      <section class="hero" id="top">
+        <h1>Campus Parkour</h1>
+        <p class="lead">Use a pose to make the character jump, then add running and obstacles.</p>
+        <ul class="meta">
+          <li>Primary 4–6</li>
+          <li>About 45 minutes</li>
+          <li>Pose Project + Playground</li>
+        </ul>
+        <div class="hero-shots">
+          <figure>
+            <img src="images/40_stage_play.png" width="700" height="549" alt="Game in progress: in front of a campus building with rainbow walls, a girl in a blue school uniform runs on the grass. Top left, 「已堅持秒數」 (seconds survived) shows 0 and speed shows 6.">
+            <figcaption>Playing</figcaption>
+          </figure>
+          <figure>
+            <img src="images/41_game_over.png" width="722" height="540" alt="Game over screen: a girl in a blue school uniform waves in the campus courtyard. The cream sign in the middle says 「遊戲結束！再按綠旗重新開始」 (Game over! Press the green flag to start again).">
+            <figcaption>Game over</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ========== Prep ========== -->
+      <section class="stage stage--prep" id="prep">
+        <header class="banner banner--prep">
+          <p class="banner-no">0</p>
+          <div>
+            <h2>Prep</h2>
+            <dl class="tickets">
+              <div>
+                <dt>Open</dt>
+                <dd>For Stage 1 later, use <span class="mono">01_階段1_學生版.sb3</span>. For now, set the language and train your model.</dd>
+              </div>
+              <div>
+                <dt>Goal</dt>
+                <dd>Pick your Playground language, open the student file, and train your own pose model.</dd>
+              </div>
+              <div>
+                <dt>Done when</dt>
+                <dd>You have copied your own model link and turned off the Teachable Machine camera.</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--prep" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--prep" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">Download this file</a></p>
+          </div>
+        </header>
+
+        <article class="plate" id="prep-files">
+          <h3>Three student files, each one builds on the last</h3>
+          <p class="say">Open the files in MIT RAISE Playground, not regular Scratch. Press “Open in Playground” to open that stage’s file straight away. To save a file to your computer first, press “Download”, then use <strong>File → Load from your computer</strong>.</p>
+          <div class="flag flag--sky">The screenshots on this page show the Traditional Chinese Playground. To see English block labels, click the globe icon at the top → English. The blocks are the same; only the labels change to English.</div>
+          <table class="cumul">
+            <caption>Stage 1 still needs the jump, the run and the obstacles. Each later file already has the answers from the stage before.</caption>
+            <thead>
+              <tr>
+                <th>Open this file</th>
+                <th>Jump</th>
+                <th>Run</th>
+                <th>Obstacles</th>
+                <th>Open</th>
+                <th>Download</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="mono">01_階段1_學生版.sb3</span></th>
+                <td><span class="mark mark--do">Do this</span></td>
+                <td><span class="mark mark--no">Not yet</span></td>
+                <td><span class="mark mark--no">Not yet</span></td>
+              
+                <td><a class="btn-dl btn-dl--jump" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">Open</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--jump" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">Download</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">02_階段2_學生版.sb3</span></th>
+                <td><span class="mark mark--yes">Done</span></td>
+                <td><span class="mark mark--do">Do this</span></td>
+                <td><span class="mark mark--no">Not yet</span></td>
+              
+                <td><a class="btn-dl btn-dl--run" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/02_stage2_student.sb3" target="_blank" rel="noopener">Open</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--run" href="https://drive.google.com/uc?export=download&id=16BytiX2nMMlnnX0EGVPki07Y-aHPc_xh" download="02_階段2_學生版.sb3">Download</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">03_階段3_學生版.sb3</span></th>
+                <td><span class="mark mark--yes">Done</span></td>
+                <td><span class="mark mark--yes">Done</span></td>
+                <td><span class="mark mark--do">Do this</span></td>
+              
+                <td><a class="btn-dl btn-dl--obs" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/03_stage3_student.sb3" target="_blank" rel="noopener">Open</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--obs" href="https://drive.google.com/uc?export=download&id=1784d89Otu3SDwbNakIW82AuBVwI-7BQA" download="03_階段3_學生版.sb3">Download</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mono">00_完整版.sb3</span></th>
+                <td colspan="3"><span class="mark mark--all">The whole game</span></td>
+              
+                <td><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">Open</a></td>
+                <td><a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">Download</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <ul class="built" aria-label="Already built into all three student files">
+            <li>Sprites 「玩家」 (Player) / 「地面」 (Ground) / 「障礙」 (Obstacle)</li>
+            <li>Costumes Run · Run2 · Jump</li>
+            <li>Jump arc</li>
+            <li>Keyboard jump</li>
+            <li>Score and speed-up</li>
+            <li>Scrolling ground</li>
+            <li>Game-over screen</li>
+            <li>use model (URL is empty)</li>
+          </ul>
+        </article>
+
+        <article class="plate" id="prep-numbers">
+          <h3>Numbers in the game</h3>
+          <ul class="chips">
+            <li><strong>3–3.3 sec</strong><span>Gap between obstacles</span></li>
+            <li><strong>1.2 sec</strong><span>Wait at the start</span></li>
+            <li><strong>speed 6</strong><span>Speed at the start</span></li>
+            <li><strong>+1 every 5 sec</strong><span>Then it keeps speeding up</span></li>
+            <li><strong>speed &gt; 9</strong><span>The game ends even if no obstacle hits you</span></li>
+          </ul>
+        </article>
+
+        <article class="step" id="prep-lang">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>Choose your Playground language</h3>
+          </div>
+          <p class="say">Open <a href="https://playground.raise.mit.edu/create/">playground.raise.mit.edu/create/</a> and click the globe icon. Pick <strong>English</strong> to see English blocks, or 「繁體中文」 (Traditional Chinese) at the bottom of the list to match the screenshots on this page.</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/00_language_menu.png" width="540" height="898" alt="The globe icon at the top of Playground is open, showing the language list. 「繁體中文」 (Traditional Chinese) at the bottom is highlighted in blue."></div>
+            <figcaption>The list has no separate “Hong Kong” option. Some menus at the top stay in English even in the Chinese interface. That is normal.</figcaption>
+          </figure>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/01_home_zh.png" width="1920" height="1078" alt="A new Playground project in Traditional Chinese: on the left are the Code, Costumes and Sounds tabs and the block categories in Chinese; on the right stage is the default orange Sprite1."></div>
+            <figcaption>On the left you should see the Code, Costumes and Sounds tabs, plus Motion, Looks and the other categories. In this screenshot the normal blocks are in Chinese. <code>use model</code> and <code>when model detects</code> in the video-sensing category (視訊偵測) stay in English either way. “switch costume to” is in the Looks category (外觀).</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-open">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>Open the student file</h3>
+          </div>
+          <p class="say">Press “Open in Playground” and Stage 1 loads by itself, so you can go to the next step. If you downloaded it first, use <strong>File → Load from your computer</strong> and choose <span class="mono">01_階段1_學生版.sb3</span> for Stage 1.</p>
+          <p class="banner-dl"><a class="btn-dl btn-dl--prep" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--prep" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">Download this file</a></p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/02_file_menu.png" width="799" height="357" alt="The Playground File menu (檔案) is open, showing New Project, Load from your computer and Save to your computer in Chinese."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-loaded">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>Check that the student file loaded</h3>
+          </div>
+          <p class="say">The project name changes to 01_階段1_學生版. The sprites are 「玩家」 (Player), 「地面」 (Ground) and 「障礙」 (Obstacle). The player is at x = −130, y = −22, size 35. <code>speed</code> starts at 6.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/10_stage1_loaded_player.png" width="1920" height="1078" alt="The Stage 1 student file is loaded: the project name at the top is 01_階段1_學生版, the sprite 「玩家」 is selected, the top of the green-flag script is an empty use model, the stage on the right is campus grass, and speed shows 6."></div>
+            <figcaption><code>use model</code> is already there, but its URL is empty.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-pose">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>Choose “Pose Project”</h3>
+          </div>
+          <p class="say">Open <a href="https://teachablemachine.withgoogle.com">teachablemachine.withgoogle.com</a>. Click “Pose Project” (「姿勢專案」 in the Chinese interface). Don’t choose Image or Audio. You can change the Teachable Machine language at the bottom right.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/07_choose_pose_project.png" width="1920" height="1072" alt="The Teachable Machine new project page. A red circle marks Pose Project (姿勢專案) on the right. The language at the bottom right is 中文（台灣）."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-names">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>Rename the classes Jump and Run</h3>
+          </div>
+          <p class="say">Click the pencil icon to rename them. They must be exactly <code>Jump</code> and <code>Run</code>, with the same capital letters.</p>
+          <div class="flag flag--badge">Don’t write jump, JUMP or 「跳躍」. If the name is different, Playground won’t detect it.</div>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/06_class_names_jump_run.png" width="950" height="750" alt="The two class names are now Jump and Run, each marked with a red circle."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-cam">
+          <div class="step-hd">
+            <span class="no">6</span>
+            <h3>Turn on the webcam</h3>
+          </div>
+          <p class="say">In the Jump box, click “Webcam” (「網路攝影機」 in the Chinese interface). If your browser asks, click Allow.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/05_webcam_buttons_zh.png" width="1400" height="750" alt="In the Jump and Run boxes, the light blue Webcam button (網路攝影機) is marked with a red circle."></div>
+            <figcaption>After recording Jump, stop the camera, then turn it on for Run.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-samples">
+          <div class="step-hd">
+            <span class="no">7</span>
+            <h3>Record Jump and Run samples</h3>
+          </div>
+          <p class="say">Jump in front of the camera and take lots of samples for Jump. Then turn on the camera for Run: stand still or jog on the spot, but don’t jump. The more different the two poses look, the better.</p>
+        </article>
+
+        <article class="step" id="prep-train">
+          <div class="step-hd">
+            <span class="no">8</span>
+            <h3>Train the model</h3>
+          </div>
+          <p class="say">Click “Train Model” (「訓練模型」 in the Chinese interface). Don’t switch tabs while it trains.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/04_training_in_progress.png" width="1881" height="911" alt="Teachable Machine is training: a red circle marks the Training progress in the middle, and a “Don’t switch tabs” notice is at the top."></div>
+            <figcaption>This picture shows the English interface. The buttons are in the same place in Chinese.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-export">
+          <div class="step-hd">
+            <span class="no">9</span>
+            <h3>Preview, then export</h3>
+          </div>
+          <p class="say">Try Jump and Run in front of the camera. When it works well, click “Export Model” (「匯出模型」 in the Chinese interface).</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/03_preview_export_model.png" width="1885" height="909" alt="After training: a red circle marks Preview and Export Model at the top right. The preview shows Jump at 100%."></div>
+            <figcaption>This picture shows the English interface. The buttons are in the same place in Chinese.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-upload">
+          <div class="step-hd">
+            <span class="no">10</span>
+            <h3>Upload the model</h3>
+          </div>
+          <p class="say">Choose “Upload (shareable link)”, then click “Upload my model”.</p>
+          <div class="flag flag--plaque">The picture shows a placeholder URL from before the upload. It won’t work. Wait until you see Copy and a full URL.</div>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/02_export_upload_model.png" width="1874" height="892" alt="In the export window, Upload (shareable link) is selected and a red circle marks Upload my model. Under Your sharable link there is still a placeholder URL."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-copy">
+          <div class="step-hd">
+            <span class="no">11</span>
+            <h3>Copy your own link</h3>
+          </div>
+          <p class="say">Click “Copy”. The URL starts with https://teachablemachine.<wbr>withgoogle.com/<wbr>models/ and usually ends with /.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/01_export_copy_link.png" width="1872" height="891" alt="The export window now shows a full Teachable Machine shareable link and a Copy button, marked with a red circle."></div>
+            <figcaption>The URL in the picture is only an example. Copy your own link.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="prep-closecam">
+          <div class="step-hd">
+            <span class="no">12</span>
+            <h3>Turn off the camera first</h3>
+          </div>
+          <p class="say">Before you go back to Playground, stop or turn off the Teachable Machine camera (or close that tab).</p>
+          <div class="flag flag--badge">Usually only one website can use the camera at a time. If you leave it on, Playground may not be able to turn on its video.</div>
+        </article>
+      </section>
+
+      <!-- ========== Stage 1 Jump ========== -->
+      <section class="stage stage--jump" id="jump">
+        <header class="banner banner--jump">
+          <p class="banner-no">1</p>
+          <div>
+            <h2>Stage 1 · Jump with a pose</h2>
+            <dl class="tickets">
+              <div>
+                <dt>Open</dt>
+                <dd><span class="mono">01_階段1_學生版.sb3</span>. Select the sprite 「玩家」 (Player) and the Code tab (程式) on the left.</dd>
+              </div>
+              <div>
+                <dt>Goal</dt>
+                <dd>Paste your own model URL, and broadcast 「跳躍」 (jump) when the model detects Jump.</dd>
+              </div>
+              <div>
+                <dt>Done when</dt>
+                <dd>The space bar or the Jump pose makes the character jump.</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--jump" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/01_stage1_student.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--jump" href="https://drive.google.com/uc?export=download&id=1kAii0ooZtgSnyBqcgXFcJRJCFqeSJFic" download="01_階段1_學生版.sb3">Download this file</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="jump-empty">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>Find the empty <code>use model</code></h3>
+          </div>
+          <p class="say">At the top of the green-flag script, the <code>use model</code> box is empty. The extension blocks are in English. That is normal.</p>
+          <div class="flag flag--sky">If the URL is empty and you press the green flag, you may see 404 or undefinedmodel.json. That is normal. Paste your URL, press the green flag again, and it goes away.</div>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/11_use_model_empty.png" width="665" height="748" alt="The URL box in the green use model block is empty. Above it is when green flag clicked (當綠旗被點擊); below it is video on (視訊設為開啟)."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-paste">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>Paste your own URL</h3>
+          </div>
+          <p class="say">Paste the link you copied into <code>use model</code>. The video on block (視訊設為開啟) and transparency 80 are already set, so leave them as they are.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/10_paste_model_url.png" width="1898" height="906" alt="In Playground, the URL box of the use model block is marked with a red circle. A Teachable Machine model link is pasted there as an example."></div>
+            <figcaption>The URL in the picture is only an example. Paste your own link.</figcaption>
+          </figure>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/14_use_model_with_url.png" width="680" height="320" alt="In the green-flag script, use model is filled with a URL starting teachablemachine.withgoogle.com/models, as an example of what it looks like when done."></div>
+            <figcaption>This is what it looks like when it’s done. It is also only an example.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-class">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>Change Class 1 to Jump</h3>
+          </div>
+          <p class="say">Click the video-sensing category (視訊偵測) at the bottom left. Find <code>when model detects</code>, change Class 1 to Jump, then drag the block to an empty spot in the code area. Don’t attach it under the green flag.</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/12_tm_palette.png" width="520" height="834" alt="The video-sensing category (視訊偵測) at the bottom of the block categories on the left is selected. The palette shows the English extension blocks use model and when model detects."></div>
+          </figure>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/09_tm_palette_steps.png" width="1099" height="660" alt="The video-sensing category on the left is marked as step 1, changing the when model detects menu to Jump is step 2, and the block dragged into the code area is step 3."></div>
+            <figcaption>1 Choose the category → 2 Change it to Jump → 3 Drag it to the code area. Don’t choose Run.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-broadcast">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>Attach “broadcast 「跳躍」”</h3>
+          </div>
+          <p class="say">Go to the Events category (事件). Snap “broadcast” (廣播訊息) under <code>when model detects Jump</code>, and choose the message 「跳躍」 that is already there.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/08_broadcast_jump_blocks.png" width="1321" height="736" alt="The Events category (事件) is marked with a red circle. A red arrow points to the broadcast 「跳躍」 block, which is attached under when model detects Jump."></div>
+          </figure>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/15_when_model_detects_jump_broadcast.png" width="680" height="150" alt="The Chinese block broadcast 「跳躍」 (廣播訊息 跳躍) is attached under when model detects Jump."></div>
+            <figcaption>The top block is in English and the bottom block is in Chinese here. Snap the two together.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="jump-keys">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>The keyboard backup is already built</h3>
+          </div>
+          <p class="say">The space bar and the up arrow already broadcast 「跳躍」, so you don’t need to build this. If the camera isn’t ready yet, press a key to try a jump.</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/16_keyboard_fallback.png" width="340" height="235" alt="Scripts: when space key pressed and when up arrow key pressed, each with broadcast 「跳躍」 below."></div>
+          </figure>
+        </article>
+
+        <article class="check" id="jump-test">
+          <h3>How do you know it worked?</h3>
+          <ul>
+            <li><code>use model</code> has your own full URL.</li>
+            <li>Press the green flag and wait for the green tick that shows the model has loaded, then start moving.</li>
+            <li>The space bar or up arrow should make the player jump, and so should the Jump pose.</li>
+            <li>When you do the Run pose, it should not keep jumping.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== Stage 2 Run ========== -->
+      <section class="stage stage--run" id="run">
+        <header class="banner banner--run">
+          <p class="banner-no">2</p>
+          <div>
+            <h2>Stage 2 · Run with costumes</h2>
+            <dl class="tickets">
+              <div>
+                <dt>Open</dt>
+                <dd><span class="mono">02_階段2_學生版.sb3</span>. The Stage 1 answers are already inside.</dd>
+              </div>
+              <div>
+                <dt>Goal</dt>
+                <dd>Use the costumes Run and Run2 to make the character run on the ground.</dd>
+              </div>
+              <div>
+                <dt>Done when</dt>
+                <dd>On the ground, the legs move. In the air, they stop moving.</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--run" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/02_stage2_student.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--run" href="https://drive.google.com/uc?export=download&id=16BytiX2nMMlnnX0EGVPki07Y-aHPc_xh" download="02_階段2_學生版.sb3">Download this file</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="run-costumes">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>Check the three costumes</h3>
+          </div>
+          <p class="say">Select 「玩家」 (Player) and open the Costumes tab (造型). When you’ve had a look, go back to Code (程式).</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/20_costumes_tab.png" width="1190" height="915" alt="The Costumes tab for 「玩家」: the left side lists the three costumes Run, Run2 and Jump; the middle shows the girl in a blue school uniform running with her legs apart."></div>
+            <figcaption>Run has the legs apart, Run2 has the legs together, and Jump is in the air. You don’t need to draw them.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="run-looks">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>“switch costume to” is in Looks</h3>
+          </div>
+          <p class="say">Open the Looks category (外觀) on the left and find “switch costume to” (造型換成).</p>
+          <figure class="fig fig--tall">
+            <div class="fig-frame"><img src="images/22_looks_palette.png" width="430" height="940" alt="The Looks category (外觀) is selected on the left. The palette shows the purple “switch costume to” (造型換成) block and others."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="run-missing">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>The running loop is still missing</h3>
+          </div>
+          <p class="say">You will see the jump blocks from Stage 1, but there is no running loop yet.</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/21_stage2_code_missing_run.png" width="705" height="690" alt="The Stage 2 code area shows the Stage 1 blocks: when model detects Jump broadcasts 「跳躍」, and the space and up arrow keys broadcast 「跳躍」. There is no running loop yet."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="run-ground">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>Run only on the ground</h3>
+          </div>
+          <p class="say">Inside “forever”, add an “if”: 「進行中」 (in progress) = 1 <em>and</em> y position = −22.</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/23_run_loop_condition.png" width="570" height="82" alt="The if block’s condition is 「進行中」 = 1 and y position = −22, and inside it is switch costume to Run."></div>
+            <figcaption>That way, the legs stop moving while the character is in the air.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="run-full">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>Check the full running loop</h3>
+          </div>
+          <p class="say">when green flag clicked → wait 0.05 seconds → forever → if (the condition above): switch costume to Run, wait 0.12 seconds, switch costume to Run2, wait 0.12 seconds.</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/24_run_loop_full.png" width="570" height="490" alt="The full running loop: when green flag clicked, wait 0.05 seconds, forever; if 「進行中」 = 1 and y position = −22, switch costume to Run, wait 0.12 seconds, switch costume to Run2, wait 0.12 seconds."></div>
+          </figure>
+        </article>
+
+        <article class="check" id="run-test">
+          <h3>How do you know it worked?</h3>
+          <ul>
+            <li>On the ground, the costume switches back and forth between Run and Run2.</li>
+            <li>In the air, it should not keep switching.</li>
+            <li>The running animation starts again only after landing.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== Stage 3 Obstacles ========== -->
+      <section class="stage stage--obs" id="obs">
+        <header class="banner banner--obs">
+          <p class="banner-no">3</p>
+          <div>
+            <h2>Stage 3 · Obstacles appear</h2>
+            <dl class="tickets">
+              <div>
+                <dt>Open</dt>
+                <dd><span class="mono">03_階段3_學生版.sb3</span>. Select the sprite 「障礙」 (Obstacle). The Stage 1 and 2 answers are already inside.</dd>
+              </div>
+              <div>
+                <dt>Goal</dt>
+                <dd>Make 「障礙」 keep creating clones that move left, and end the game when a clone touches the player.</dd>
+              </div>
+              <div>
+                <dt>Done when</dt>
+                <dd>Obstacles appear from the right and move left. If one touches the player, the game ends.</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--obs" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/03_stage3_student.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--obs" href="https://drive.google.com/uc?export=download&id=1784d89Otu3SDwbNakIW82AuBVwI-7BQA" download="03_階段3_學生版.sb3">Download this file</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="obs-note">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>At the start there is only a note</h3>
+          </div>
+          <p class="say">The code area only has a yellow comment. There are no blocks for creating clones yet.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/30_obstacle_selected.png" width="1290" height="920" alt="The sprite 「障礙」 is selected. The code area only has one yellow comment, written in Chinese, and no blocks for creating clones yet."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-spawn">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>The script that creates clones</h3>
+          </div>
+          <p class="say">when green flag clicked → hide → wait 1.2 seconds → forever → if 「進行中」 = 1: create clone of myself, then wait (pick random 3 to 3.3) seconds.</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/32_spawn_full.png" width="630" height="650" alt="The obstacle’s clone-creating script: when green flag clicked, hide, wait 1.2 seconds; inside forever, if 「進行中」 = 1, create clone of myself and wait (pick random 3 to 3.3) seconds."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-wait">
+          <div class="step-hd">
+            <span class="no">3</span>
+            <h3>Wait 3 to 3.3 seconds</h3>
+          </div>
+          <p class="say">Inside “wait” is “pick random 3 to 3.3”. Type the two numbers as 3 and 3.3.</p>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/31_wait_random_3_3.3.png" width="450" height="140" alt="Close-up of the wait block: inside it is pick random 3 to 3.3."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-top">
+          <div class="step-hd">
+            <span class="no">4</span>
+            <h3>The top half of the clone script</h3>
+          </div>
+          <p class="say">when I start as a clone → switch costume to (pick random 1 to 3) → show → go to x: 240 y: −70 → forever → if 「進行中」 = 1: change x by (0 − speed).</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/34a_clone_top.png" width="500" height="550" alt="when I start as a clone: switch costume to (pick random 1 to 3), show, go to x: 240 y: −70; inside forever, if 「進行中」 = 1, change x by (0 − speed)."></div>
+            <figcaption>The clone appears on the right side of the screen (x = 240, y = −70) and then moves left.</figcaption>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-speed">
+          <div class="step-hd">
+            <span class="no">5</span>
+            <h3>Easy to get wrong: change x by (0 − speed)</h3>
+          </div>
+          <p class="say">The correct block is “change x by (0 − speed)”. First take the green subtract operator (0 − 0), put 0 on the left and <code>speed</code> on the right, then put the whole operator inside “change x by”.</p>
+          <div class="flag flag--track">Don’t write only “change x by speed”, or the obstacles will move to the right.</div>
+          <figure class="fig fig--tiny">
+            <div class="fig-frame"><img src="images/33_changex_0_minus_speed.png" width="480" height="210" alt="Close-up: inside if 「進行中」 = 1, the blue change x by block holds the green 0 − speed operator."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="obs-bottom">
+          <div class="step-hd">
+            <span class="no">6</span>
+            <h3>The bottom half of the clone script</h3>
+          </div>
+          <p class="say">If touching 「玩家」 (Player), set 「進行中」 to 0 and broadcast <code>end game</code>. If x position &lt; −260, delete this clone. If the game is not in progress, hide.</p>
+          <figure class="fig fig--block">
+            <div class="fig-frame"><img src="images/34b_clone_bottom.png" width="500" height="680" alt="Bottom half of the clone script: if touching 「玩家」, set 「進行中」 to 0 and broadcast end game; if x position < −260, delete this clone; else hide."></div>
+          </figure>
+        </article>
+
+        <article class="check" id="obs-test">
+          <h3>How do you know it worked?</h3>
+          <ul>
+            <li>After you press the green flag, the original obstacle should hide first.</li>
+            <li>After about 1.2 seconds, a clone appears from the right and moves left.</li>
+            <li>About every 3 to 3.3 seconds, another one appears.</li>
+            <li>When you hit an obstacle, you should see 「遊戲結束！」 (Game over!).</li>
+            <li>If the obstacles move right or don’t move, check that you wrote “change x by (0 − speed)”.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ========== Play ========== -->
+      <section class="stage stage--full" id="play">
+        <header class="banner banner--full">
+          <p class="banner-no" aria-hidden="true">▶</p>
+          <div>
+            <h2>Play · Try the game</h2>
+            <dl class="tickets">
+              <div>
+                <dt>Open</dt>
+                <dd><span class="mono">00_完整版.sb3</span>, or the file you finished yourself.</dd>
+              </div>
+              <div>
+                <dt>Goal</dt>
+                <dd>Play the whole game from the start.</dd>
+              </div>
+              <div>
+                <dt>Done when</dt>
+                <dd>It jumps, it runs and there are obstacles. If you hit an obstacle, or <code>speed</code> goes above 9, the game-over screen appears.</dd>
+              </div>
+            </dl>
+            <p class="banner-dl"><a class="btn-dl btn-dl--full" href="https://playground.raise.mit.edu/create/?project=https://innotech.jerming.uk/projects/campus-parkour/00_complete.sb3" target="_blank" rel="noopener">Open in Playground</a> <a class="btn-dl btn-dl--ghost btn-dl--full" href="https://drive.google.com/uc?export=download&id=1d3t0DGrczjkiDaV47IHZ-49Y9P-EuKkp" download="00_完整版.sb3">Download this file</a></p>
+          </div>
+        </header>
+
+        <article class="step" id="play-go">
+          <div class="step-hd">
+            <span class="no">1</span>
+            <h3>Press the green flag to start</h3>
+          </div>
+          <p class="say">Look at the top left: 「已堅持秒數」 (seconds survived) and <code>speed</code>. <code>speed</code> starts at 6 and goes up by 1 every 5 seconds. When <code>speed</code> is greater than 9, the game ends even if you don’t hit an obstacle.</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="Game in progress: in front of the campus building, a girl in a blue school uniform runs on the grass. Top left, 「已堅持秒數」 shows 0 and speed shows 6."></div>
+          </figure>
+        </article>
+
+        <article class="step" id="play-over">
+          <div class="step-hd">
+            <span class="no">2</span>
+            <h3>After game over, press the green flag again</h3>
+          </div>
+          <p class="say">While you play, check: does it jump? Does it run on the ground? Do obstacles come in from the right? Does the game-over screen appear?</p>
+          <figure class="fig fig--wide">
+            <div class="fig-frame"><img src="images/41_game_over.png" width="722" height="540" alt="Game over screen: a girl in a blue school uniform waves. The sign in the middle says 「遊戲結束！再按綠旗重新開始」 (Game over! Press the green flag to start again). Top left, the score is 3 and speed is 10."></div>
+            <figcaption>You see this screen when you hit an obstacle, or when <code>speed</code> is greater than 9.</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- ========== FAQ ========== -->
+      <section class="faq" id="faq">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3>Empty URL shows 404?</h3>
+            <p>That’s normal. Paste your own URL, then press the green flag again.</p>
+          </article>
+          <article class="faq-card">
+            <h3>Wrong class name?</h3>
+            <p>It must be exactly <code>Jump</code> and <code>Run</code>, with the same capital letters.</p>
+          </article>
+          <article class="faq-card">
+            <h3>Playground can’t open the camera?</h3>
+            <p>First turn off the Teachable Machine webcam, or close that tab.</p>
+          </article>
+          <article class="faq-card">
+            <h3>Obstacles going the wrong way?</h3>
+            <p>“change x by” must hold (0 − speed), that is, 0 minus <code>speed</code>.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <nav class="lane" aria-label="Stages">
+      <p class="lane-title">Stages</p>
+      <ol>
+        <li><a href="#prep"><span class="bib bib--prep">0</span>Prep</a></li>
+        <li><a href="#jump"><span class="bib bib--jump">1</span>Jump</a></li>
+        <li><a href="#run"><span class="bib bib--run">2</span>Run</a></li>
+        <li><a href="#obs"><span class="bib bib--obs">3</span>Obstacles</a></li>
+        <li><a href="#play"><span class="bib bib--full" aria-hidden="true">▶</span>Play</a></li>
+        <li><a href="#faq"><span class="bib bib--faq">?</span>FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <footer class="foot">
+    <p>45-minute primary coding workshop · Campus Parkour (Teachable Machine Pose Project + MIT RAISE Playground)</p>
+  </footer>
+
+  <script>
+  (function () {
+    const ids = ["top", "prep", "jump", "run", "obs", "play", "faq"];
+    const links = document.querySelectorAll('.lane a, .stages-top a');
+    const map = new Map();
+    links.forEach((a) => {
+      const id = (a.getAttribute("href") || "").replace("#", "");
+      if (!map.has(id)) map.set(id, []);
+      map.get(id).push(a);
+    });
+
+    const setHere = (id) => {
+      links.forEach((a) => a.classList.remove("is-here"));
+      (map.get(id) || []).forEach((a) => a.classList.add("is-here"));
+    };
+
+    const observed = ids
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    if (!("IntersectionObserver" in window) || !observed.length) return;
+
+    const io = new IntersectionObserver((entries) => {
+      const vis = entries
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      if (vis[0] && vis[0].target.id !== "top") setHere(vis[0].target.id);
+      else if (vis[0]) setHere("prep");
+    }, { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.15, 0.4, 0.7] });
+
+    observed.forEach((el) => io.observe(el));
+  })();
+  </script>
+</body>
+</html>
