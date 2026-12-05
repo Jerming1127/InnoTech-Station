@@ -150,7 +150,7 @@
             <li><strong>1.2 秒</strong><span>開頭先等待</span></li>
             <li><strong>speed 6</strong><span>開始時的速度</span></li>
             <li><strong>每 5 秒 +1</strong><span>之後不斷加速</span></li>
-            <li><strong>speed &gt; 10</strong><span>撞到障礙後，而且 speed 大於 10，才會說「遊戲結束！」</span></li>
+            <li><strong>speed &gt; 10</strong><span>「進行中」= 1 而且 speed 大於 10 時，就不再每 5 秒加速</span></li>
           </ul>
         </article>
 
@@ -284,8 +284,8 @@
             <figcaption>圖中網址只是示例，請複製你自己的那一條。</figcaption>
           </figure>
           <div class="copy-model">
-            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEndl/" data-copied-label="已複製到剪貼簿" data-fail-label="複製失敗，請手動選取網址">複製老師即場訓練的AI</button>
-            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEndl/</code>
+            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/Oovtdr5j7/" data-copied-label="已複製到剪貼簿" data-fail-label="複製失敗，請手動選取網址">複製老師即場訓練的AI</button>
+            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/Oovtdr5j7/</code>
             <p class="copy-model-feedback" aria-live="polite"></p>
           </div>
 </article>
@@ -343,8 +343,8 @@
           </div>
           <p class="say">把複製的連結貼進 use model。「視訊設為開啟」和透明度 80 已裝好，不用改。</p>
                     <div class="copy-model">
-            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEndl/" data-copied-label="已複製到剪貼簿" data-fail-label="複製失敗，請手動選取網址">複製老師即場訓練的AI</button>
-            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEndl/</code>
+            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/Oovtdr5j7/" data-copied-label="已複製到剪貼簿" data-fail-label="複製失敗，請手動選取網址">複製老師即場訓練的AI</button>
+            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/Oovtdr5j7/</code>
             <p class="copy-model-feedback" aria-live="polite"></p>
           </div>
           <figure class="fig fig--wide">
@@ -598,7 +598,7 @@
             <li>按綠旗後，原身的障礙應先隱藏。</li>
             <li>約 1.2 秒後，分身從右邊出現，向左移動。</li>
             <li>每隔大約 3 到 3.3 秒，再出現下一個。</li>
-            <li>碰到障礙時，應看到「遊戲結束！」。</li>
+            <li>碰到障礙時，應出現結束畫面。</li>
             <li>若向右走或不動，檢查是不是寫成「x 改變（0 − speed）」。</li>
           </ul>
         </article>
@@ -633,7 +633,7 @@
             <span class="no">1</span>
             <h3>按綠旗開始</h3>
           </div>
-          <p class="say">留意左上角的「已堅持秒數」和 speed。speed 開頭是 6，每 5 秒加 1。撞到障礙後，「進行中」會變成 0。要「進行中」= 0 而且 speed 大於 10，角色才會說「遊戲結束！」。</p>
+          <p class="say">留意左上角的「已堅持秒數」和 speed。speed 開頭是 6，每 5 秒加 1。當「進行中」= 1 而且 speed 大於 10，就不再每 5 秒加速。撞到障礙後，「進行中」會變成 0，並出現結束畫面。</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="遊戲進行中：校園大樓前，穿藍色校服的女生在草地上跑步，左上角已堅持秒數為 0，speed 為 6"></div>
           </figure>

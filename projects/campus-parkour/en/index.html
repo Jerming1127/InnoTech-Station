@@ -151,7 +151,7 @@
             <li><strong>1.2 sec</strong><span>Wait at the start</span></li>
             <li><strong>speed 6</strong><span>Speed at the start</span></li>
             <li><strong>+1 every 5 sec</strong><span>Then it keeps speeding up</span></li>
-            <li><strong>speed &gt; 10</strong><span>After you hit an obstacle, and <code>speed</code> is above 10, the girl says 「遊戲結束！」</span></li>
+            <li><strong>speed &gt; 10</strong><span>When 「進行中」 = 1 and <code>speed</code> is greater than 10, speed stops going up every 5 seconds</span></li>
           </ul>
         </article>
 
@@ -285,8 +285,8 @@
             <figcaption>The URL in the picture is only an example. Copy your own link.</figcaption>
           </figure>
           <div class="copy-model">
-            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEndl/" data-copied-label="Copied to clipboard" data-fail-label="Copy failed — select the URL by hand">Copy the AI the teacher trained in class</button>
-            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEndl/</code>
+            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/Oovtdr5j7/" data-copied-label="Copied to clipboard" data-fail-label="Copy failed — select the URL by hand">Copy the AI the teacher trained in class</button>
+            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/Oovtdr5j7/</code>
             <p class="copy-model-feedback" aria-live="polite"></p>
           </div>
 </article>
@@ -344,8 +344,8 @@
           </div>
           <p class="say">Paste the link you copied into <code>use model</code>. The video on block (視訊設為開啟) and transparency 80 are already set, so leave them as they are.</p>
                     <div class="copy-model">
-            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEndl/" data-copied-label="Copied to clipboard" data-fail-label="Copy failed — select the URL by hand">Copy the AI the teacher trained in class</button>
-            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEndl/</code>
+            <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/Oovtdr5j7/" data-copied-label="Copied to clipboard" data-fail-label="Copy failed — select the URL by hand">Copy the AI the teacher trained in class</button>
+            <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/Oovtdr5j7/</code>
             <p class="copy-model-feedback" aria-live="polite"></p>
           </div>
           <figure class="fig fig--wide">
@@ -599,7 +599,7 @@
             <li>After you press the green flag, the original obstacle should hide first.</li>
             <li>After about 1.2 seconds, a clone appears from the right and moves left.</li>
             <li>About every 3 to 3.3 seconds, another one appears.</li>
-            <li>When you hit an obstacle, you should see 「遊戲結束！」 (Game over!).</li>
+            <li>When you hit an obstacle, the end screen should appear.</li>
             <li>If the obstacles move right or don’t move, check that you wrote “change x by (0 − speed)”.</li>
           </ul>
         </article>
@@ -634,7 +634,7 @@
             <span class="no">1</span>
             <h3>Press the green flag to start</h3>
           </div>
-          <p class="say">Look at the top left: 「已堅持秒數」 (seconds survived) and <code>speed</code>. <code>speed</code> starts at 6 and goes up by 1 every 5 seconds. After you hit an obstacle, 「進行中」 becomes 0. Only when 「進行中」 = 0 and <code>speed</code> is greater than 10 does the character say 「遊戲結束！」 (Game over!).</p>
+          <p class="say">Look at the top left: 「已堅持秒數」 (seconds survived) and <code>speed</code>. <code>speed</code> starts at 6 and goes up by 1 every 5 seconds. When 「進行中」 = 1 and <code>speed</code> is greater than 10, speed stops going up every 5 seconds. After you hit an obstacle, 「進行中」 becomes 0 and the end screen appears.</p>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/40_stage_play.png" width="700" height="549" alt="Game in progress: in front of the campus building, a girl in a blue school uniform runs on the grass. Top left, 「已堅持秒數」 shows 0 and speed shows 6."></div>
           </figure>
