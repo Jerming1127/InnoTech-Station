@@ -337,6 +337,14 @@
             <h3>貼上你自己的網址</h3>
           </div>
           <p class="say">把複製的連結貼進 use model。「視訊設為開啟」和透明度 80 已裝好，不用改。</p>
+          <div class="copy-model">
+            <p class="copy-model-label">模型網址</p>
+            <div class="copy-model-row">
+              <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEnd1/</code>
+              <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEnd1/" data-copied-label="已複製到剪貼簿" data-fail-label="複製失敗，請手動選取網址">複製網址</button>
+            </div>
+            <p class="copy-model-feedback" aria-live="polite"></p>
+          </div>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/10_paste_model_url.png" width="1898" height="906" alt="Playground 中 use model 積木的網址欄被紅圈圈起，已貼上一條 teachablemachine 模型連結作為示例"></div>
             <figcaption>圖中網址只是示例，請貼你自己的連結。</figcaption>
@@ -715,6 +723,56 @@
     }, { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.15, 0.4, 0.7] });
 
     observed.forEach((el) => io.observe(el));
+  })();
+  </script>
+  <script>
+
+  (function () {
+    const buttons = document.querySelectorAll(".btn-copy-model");
+    if (!buttons.length) return;
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) { /* fall through */ }
+      }
+      return fallbackCopy(text);
+    }
+
+    buttons.forEach((btn) => {
+      const box = btn.closest(".copy-model");
+      const feedback = box ? box.querySelector(".copy-model-feedback") : null;
+      const url = btn.getAttribute("data-copy-url") || "";
+      const done = btn.getAttribute("data-copied-label") || "";
+      const fail = btn.getAttribute("data-fail-label") || "";
+      btn.addEventListener("click", async () => {
+        const ok = await copyText(url);
+        if (feedback) feedback.textContent = ok ? done : fail;
+        btn.classList.toggle("is-copied", ok);
+        if (ok) {
+          window.setTimeout(() => {
+            btn.classList.remove("is-copied");
+            if (feedback && feedback.textContent === done) feedback.textContent = "";
+          }, 2200);
+        }
+      });
+    });
   })();
   </script>
 </body>
