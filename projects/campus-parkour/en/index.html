@@ -338,6 +338,14 @@
             <h3>Paste your own URL</h3>
           </div>
           <p class="say">Paste the link you copied into <code>use model</code>. The video on block (視訊設為開啟) and transparency 80 are already set, so leave them as they are.</p>
+          <div class="copy-model">
+            <p class="copy-model-label">Model URL</p>
+            <div class="copy-model-row">
+              <code class="copy-model-url">https://teachablemachine.withgoogle.com/models/RZbvkEnd1/</code>
+              <button type="button" class="btn-copy-model" data-copy-url="https://teachablemachine.withgoogle.com/models/RZbvkEnd1/" data-copied-label="Copied to clipboard" data-fail-label="Copy failed — select the URL by hand">Copy URL</button>
+            </div>
+            <p class="copy-model-feedback" aria-live="polite"></p>
+          </div>
           <figure class="fig fig--wide">
             <div class="fig-frame"><img src="images/10_paste_model_url.png" width="1898" height="906" alt="In Playground, the URL box of the use model block is marked with a red circle. A Teachable Machine model link is pasted there as an example."></div>
             <figcaption>The URL in the picture is only an example. Paste your own link.</figcaption>
@@ -716,6 +724,56 @@
     }, { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.15, 0.4, 0.7] });
 
     observed.forEach((el) => io.observe(el));
+  })();
+  </script>
+  <script>
+
+  (function () {
+    const buttons = document.querySelectorAll(".btn-copy-model");
+    if (!buttons.length) return;
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) { /* fall through */ }
+      }
+      return fallbackCopy(text);
+    }
+
+    buttons.forEach((btn) => {
+      const box = btn.closest(".copy-model");
+      const feedback = box ? box.querySelector(".copy-model-feedback") : null;
+      const url = btn.getAttribute("data-copy-url") || "";
+      const done = btn.getAttribute("data-copied-label") || "";
+      const fail = btn.getAttribute("data-fail-label") || "";
+      btn.addEventListener("click", async () => {
+        const ok = await copyText(url);
+        if (feedback) feedback.textContent = ok ? done : fail;
+        btn.classList.toggle("is-copied", ok);
+        if (ok) {
+          window.setTimeout(() => {
+            btn.classList.remove("is-copied");
+            if (feedback && feedback.textContent === done) feedback.textContent = "";
+          }, 2200);
+        }
+      });
+    });
   })();
   </script>
 </body>

@@ -836,3 +836,74 @@ code, .mono {
 @media (max-width: 560px) {
   #prep-files { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
+
+/* —— 複製模型網址 —— */
+.copy-model {
+  margin: 0.85rem 0 1.1rem;
+  padding: 0.85rem 1rem 0.9rem;
+  background: var(--plaque);
+  border: 3px solid var(--track-dark);
+  border-radius: 0.35rem;
+  box-shadow: 4px 4px 0 var(--lane);
+  max-width: 46rem;
+}
+.copy-model-label {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display), var(--font-body), sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--navy);
+}
+.copy-model-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.7rem;
+  align-items: center;
+}
+.copy-model-url {
+  flex: 1 1 14rem;
+  min-width: 0;
+  display: block;
+  padding: 0.45rem 0.7rem;
+  background: var(--white);
+  border: 2px solid var(--track-dark);
+  border-radius: 0.3rem;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: var(--ink);
+  word-break: break-all;
+}
+.btn-copy-model {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.6rem;
+  padding: 0.4em 1.05em;
+  border: 0;
+  border-radius: 999px;
+  background: var(--badge);
+  color: #2a1400;
+  font-family: var(--font-display), var(--font-body), sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-copy-model:hover { filter: brightness(1.08); }
+.btn-copy-model:focus-visible {
+  outline: 3px solid var(--badge);
+  outline-offset: 2px;
+}
+.btn-copy-model.is-copied {
+  background: var(--grass);
+  color: #fff;
+}
+.copy-model-feedback {
+  min-height: 1.3em;
+  margin: 0.45rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--grass-dark);
+}
